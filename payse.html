@@ -8,391 +8,313 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="PAYSE · PM 포트폴리오">
 <meta property="og:description" content="잔액이 아니라, 지금 쓸 수 있는 돈을 보여주다. 2026.09 — 현재, MVP 검증, 제품 전략 재정의, 앱 구현 및 검증.">
-<meta name="theme-color" content="#FCFBF8">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://hyeyeonso.github.io/pm-portfolio-2026/payse.html">
 <meta property="og:url" content="https://hyeyeonso.github.io/pm-portfolio-2026/payse.html">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=6a5b0e7f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=e62c19d7">
 </head>
 <body data-proj="payse">
-
 <header class="top">
   <div class="wrap row1">
-    <a class="brand" href="index.html">PM 포트폴리오</a>
-    <nav class="ptabs" aria-label="프로젝트"><a class="ptab" data-p="xpark" href="xpark.html"><span class="en">01</span>X PARK</a><a class="ptab" data-p="adx" href="adx.html"><span class="en">02</span>ADX / AIVO</a><a class="ptab on" data-p="payse" href="payse.html" aria-current="page"><span class="en">03</span>PAYSE</a></nav>
+    <a class="brand" href="index.html">PM PORTFOLIO</a>
+    <nav class="ptabs" aria-label="프로젝트"><a class="ptab" href="xpark.html"><span class="n">01</span><span class="nm">X PARK</span></a><a class="ptab" href="adx.html"><span class="n">02</span><span class="nm">ADX / AIVO</span></a><a class="ptab on" href="payse.html" aria-current="page"><span class="n">03</span><span class="nm">PAYSE</span></a></nav>
     <a class="btn pdf" href="portfolio.pdf" download="PM_포트폴리오.pdf">PDF 받기</a>
   </div>
-  <div class="wrap"><nav class="toc" aria-label="이 프로젝트 목차"><a href="#overview">OVERVIEW</a><a href="#research">RESEARCH</a><a href="#mvp-test">MVP TEST</a><a href="#strategy">STRATEGY</a><a href="#roadmap">ROADMAP</a><a href="#build">BUILD</a><a href="#calculation-policy">CALCULATION POLICY</a><a href="#ai-dev-qa">AI DEV QA</a><a href="#status">STATUS</a></nav></div>
-  <div class="bar" id="bar"></div>
+  <div class="wrap"><nav class="toc" aria-label="이 프로젝트 목차"><a href="#overview">Overview</a><a href="#research">Research</a><a href="#mvp-test">MVP Test</a><a href="#strategy">Strategy</a><a href="#roadmap">Roadmap</a><a href="#build">Build</a><a href="#calculation-policy">Calculation Policy</a><a href="#ai-dev-qa">AI Dev QA</a><a href="#status">Status</a></nav></div>
 </header>
-
-<main id="top">
-
-<!-- 표지 -->
-<section class="hero" data-art="payse" aria-labelledby="t-hero">
-  <svg class="art" viewBox="1326 146 568 568" aria-hidden="true"><circle cx="1610" cy="430" r="226" fill="none" stroke="#E0B43A" stroke-width="30"/><path class="arc" pathLength="100" d="M1610.0 204.0 A226 226 0 1 1 1455.3 594.7" fill="none" stroke="#7A5A00" stroke-width="30" stroke-linecap="round"/><circle class="tip" cx="1455.3" cy="594.7" r="8" fill="#fff"/><g class="ticks"><line x1="1870.0" y1="430.0" x2="1890.0" y2="430.0" stroke="#C99A1E" stroke-width="2"/><line x1="1879.0" y1="453.5" x2="1888.9" y2="454.4" stroke="#C99A1E" stroke-width="2"/><line x1="1875.9" y1="476.9" x2="1885.7" y2="478.6" stroke="#C99A1E" stroke-width="2"/><line x1="1870.8" y1="499.9" x2="1880.5" y2="502.5" stroke="#C99A1E" stroke-width="2"/><line x1="1863.7" y1="522.3" x2="1873.1" y2="525.8" stroke="#C99A1E" stroke-width="2"/><line x1="1854.7" y1="544.1" x2="1863.8" y2="548.3" stroke="#C99A1E" stroke-width="2"/><line x1="1835.2" y1="560.0" x2="1852.5" y2="570.0" stroke="#C99A1E" stroke-width="2"/><line x1="1831.2" y1="584.9" x2="1839.4" y2="590.6" stroke="#C99A1E" stroke-width="2"/><line x1="1816.8" y1="603.6" x2="1824.5" y2="610.0" stroke="#C99A1E" stroke-width="2"/><line x1="1800.9" y1="620.9" x2="1808.0" y2="628.0" stroke="#C99A1E" stroke-width="2"/><line x1="1783.6" y1="636.8" x2="1790.0" y2="644.5" stroke="#C99A1E" stroke-width="2"/><line x1="1764.9" y1="651.2" x2="1770.6" y2="659.4" stroke="#C99A1E" stroke-width="2"/><line x1="1740.0" y1="655.2" x2="1750.0" y2="672.5" stroke="#C99A1E" stroke-width="2"/><line x1="1724.1" y1="674.7" x2="1728.3" y2="683.8" stroke="#C99A1E" stroke-width="2"/><line x1="1702.3" y1="683.7" x2="1705.8" y2="693.1" stroke="#C99A1E" stroke-width="2"/><line x1="1679.9" y1="690.8" x2="1682.5" y2="700.5" stroke="#C99A1E" stroke-width="2"/><line x1="1656.9" y1="695.9" x2="1658.6" y2="705.7" stroke="#C99A1E" stroke-width="2"/><line x1="1633.5" y1="699.0" x2="1634.4" y2="708.9" stroke="#C99A1E" stroke-width="2"/><line x1="1610.0" y1="690.0" x2="1610.0" y2="710.0" stroke="#C99A1E" stroke-width="2"/><line x1="1586.5" y1="699.0" x2="1585.6" y2="708.9" stroke="#C99A1E" stroke-width="2"/><line x1="1563.1" y1="695.9" x2="1561.4" y2="705.7" stroke="#C99A1E" stroke-width="2"/><line x1="1540.1" y1="690.8" x2="1537.5" y2="700.5" stroke="#C99A1E" stroke-width="2"/><line x1="1517.7" y1="683.7" x2="1514.2" y2="693.1" stroke="#C99A1E" stroke-width="2"/><line x1="1495.9" y1="674.7" x2="1491.7" y2="683.8" stroke="#C99A1E" stroke-width="2"/><line x1="1480.0" y1="655.2" x2="1470.0" y2="672.5" stroke="#C99A1E" stroke-width="2"/><line x1="1455.1" y1="651.2" x2="1449.4" y2="659.4" stroke="#C99A1E" stroke-width="2"/><line x1="1436.4" y1="636.8" x2="1430.0" y2="644.5" stroke="#C99A1E" stroke-width="2"/><line x1="1419.1" y1="620.9" x2="1412.0" y2="628.0" stroke="#C99A1E" stroke-width="2"/><line x1="1403.2" y1="603.6" x2="1395.5" y2="610.0" stroke="#C99A1E" stroke-width="2"/><line x1="1388.8" y1="584.9" x2="1380.6" y2="590.6" stroke="#C99A1E" stroke-width="2"/><line x1="1384.8" y1="560.0" x2="1367.5" y2="570.0" stroke="#C99A1E" stroke-width="2"/><line x1="1365.3" y1="544.1" x2="1356.2" y2="548.3" stroke="#C99A1E" stroke-width="2"/><line x1="1356.3" y1="522.3" x2="1346.9" y2="525.8" stroke="#C99A1E" stroke-width="2"/><line x1="1349.2" y1="499.9" x2="1339.5" y2="502.5" stroke="#C99A1E" stroke-width="2"/><line x1="1344.1" y1="476.9" x2="1334.3" y2="478.6" stroke="#C99A1E" stroke-width="2"/><line x1="1341.0" y1="453.5" x2="1331.1" y2="454.4" stroke="#C99A1E" stroke-width="2"/><line x1="1350.0" y1="430.0" x2="1330.0" y2="430.0" stroke="#C99A1E" stroke-width="2"/><line x1="1341.0" y1="406.5" x2="1331.1" y2="405.6" stroke="#C99A1E" stroke-width="2"/><line x1="1344.1" y1="383.1" x2="1334.3" y2="381.4" stroke="#C99A1E" stroke-width="2"/><line x1="1349.2" y1="360.1" x2="1339.5" y2="357.5" stroke="#C99A1E" stroke-width="2"/><line x1="1356.3" y1="337.7" x2="1346.9" y2="334.2" stroke="#C99A1E" stroke-width="2"/><line x1="1365.3" y1="315.9" x2="1356.2" y2="311.7" stroke="#C99A1E" stroke-width="2"/><line x1="1384.8" y1="300.0" x2="1367.5" y2="290.0" stroke="#C99A1E" stroke-width="2"/><line x1="1388.8" y1="275.1" x2="1380.6" y2="269.4" stroke="#C99A1E" stroke-width="2"/><line x1="1403.2" y1="256.4" x2="1395.5" y2="250.0" stroke="#C99A1E" stroke-width="2"/><line x1="1419.1" y1="239.1" x2="1412.0" y2="232.0" stroke="#C99A1E" stroke-width="2"/><line x1="1436.4" y1="223.2" x2="1430.0" y2="215.5" stroke="#C99A1E" stroke-width="2"/><line x1="1455.1" y1="208.8" x2="1449.4" y2="200.6" stroke="#C99A1E" stroke-width="2"/><line x1="1480.0" y1="204.8" x2="1470.0" y2="187.5" stroke="#C99A1E" stroke-width="2"/><line x1="1495.9" y1="185.3" x2="1491.7" y2="176.2" stroke="#C99A1E" stroke-width="2"/><line x1="1517.7" y1="176.3" x2="1514.2" y2="166.9" stroke="#C99A1E" stroke-width="2"/><line x1="1540.1" y1="169.2" x2="1537.5" y2="159.5" stroke="#C99A1E" stroke-width="2"/><line x1="1563.1" y1="164.1" x2="1561.4" y2="154.3" stroke="#C99A1E" stroke-width="2"/><line x1="1586.5" y1="161.0" x2="1585.6" y2="151.1" stroke="#C99A1E" stroke-width="2"/><line x1="1610.0" y1="170.0" x2="1610.0" y2="150.0" stroke="#C99A1E" stroke-width="2"/><line x1="1633.5" y1="161.0" x2="1634.4" y2="151.1" stroke="#C99A1E" stroke-width="2"/><line x1="1656.9" y1="164.1" x2="1658.6" y2="154.3" stroke="#C99A1E" stroke-width="2"/><line x1="1679.9" y1="169.2" x2="1682.5" y2="159.5" stroke="#C99A1E" stroke-width="2"/><line x1="1702.3" y1="176.3" x2="1705.8" y2="166.9" stroke="#C99A1E" stroke-width="2"/><line x1="1724.1" y1="185.3" x2="1728.3" y2="176.2" stroke="#C99A1E" stroke-width="2"/><line x1="1740.0" y1="204.8" x2="1750.0" y2="187.5" stroke="#C99A1E" stroke-width="2"/><line x1="1764.9" y1="208.8" x2="1770.6" y2="200.6" stroke="#C99A1E" stroke-width="2"/><line x1="1783.6" y1="223.2" x2="1790.0" y2="215.5" stroke="#C99A1E" stroke-width="2"/><line x1="1800.9" y1="239.1" x2="1808.0" y2="232.0" stroke="#C99A1E" stroke-width="2"/><line x1="1816.8" y1="256.4" x2="1824.5" y2="250.0" stroke="#C99A1E" stroke-width="2"/><line x1="1831.2" y1="275.1" x2="1839.4" y2="269.4" stroke="#C99A1E" stroke-width="2"/><line x1="1835.2" y1="300.0" x2="1852.5" y2="290.0" stroke="#C99A1E" stroke-width="2"/><line x1="1854.7" y1="315.9" x2="1863.8" y2="311.7" stroke="#C99A1E" stroke-width="2"/><line x1="1863.7" y1="337.7" x2="1873.1" y2="334.2" stroke="#C99A1E" stroke-width="2"/><line x1="1870.8" y1="360.1" x2="1880.5" y2="357.5" stroke="#C99A1E" stroke-width="2"/><line x1="1875.9" y1="383.1" x2="1885.7" y2="381.4" stroke="#C99A1E" stroke-width="2"/><line x1="1879.0" y1="406.5" x2="1888.9" y2="405.6" stroke="#C99A1E" stroke-width="2"/></g><circle cx="1610" cy="430" r="178" fill="none" stroke="#C99A1E" stroke-width="1.6"/></svg>
+<main>
+<aside class="mnote"><div class="wrap"><p><b>모바일에서는 프로젝트 개요만 보실 수 있어요.</b><br>전체 내용은 PDF로 다운로드 하시거나 PC에서 확인해 주세요.</p><a class="btn pdf" href="portfolio.pdf" download="PM_포트폴리오.pdf">PDF 받기</a></div></aside>
+<section class="sl cover" id="cover">
   <div class="wrap">
-    <p class="p01 rv">PROJECT 03</p>
-    <h1 id="t-hero" class="rv" style="--d:.08s"><span class="x">PAYSE</span></h1>
-    <p class="sub rv" style="--d:.16s">잔액이 아니라, 지금 쓸 수 있는 돈을 보여주다</p>
-    <dl class="meta rv" style="--d:.24s">
+    <p class="lab">Project 03</p>
+    <h1>PAYSE</h1>
+    <p class="sub">잔액이 아니라, 지금 쓸 수 있는 돈을 보여주다</p>
+    <dl>
       <div><dt>PERIOD</dt><dd>2026.09 — 현재</dd></div>
       <div><dt>SCOPE</dt><dd>MVP 검증, 제품 전략 재정의, 앱 구현 및 검증</dd></div>
     </dl>
   </div>
 </section>
 
-<!-- OVERVIEW -->
-<section class="sec" id="overview" aria-labelledby="t-ov">
+<section class="sl" id="overview">
   <div class="wrap">
-    <div class="sec-head rv">
-      <p class="kick">OVERVIEW</p>
-      <h2 class="h2" id="t-ov">월급생활자가 소비를 결정할 수 있도록<br class="br-lg"> 잔액에서 예정 지출과 모아둘 돈을 뺀 ‘쓸 수 있는 돈’을 보여줍니다.</h2>
-    </div>
-    <div class="ov block">
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Overview</p></div>
+    <h2 class="ttl">월급생활자가 소비를 결정할 수 있도록 <br>잔액에서 예정 지출과 모아둘 돈을 뺀 ‘쓸 수 있는 돈’을 보여줍니다.</h2>
+    <div class="g c-73 ov" style="align-items:start">
       <div>
-        <p class="lab rv">CORE CONCEPT<span class="ko">가용금액 계산 구조</span></p>
-        <div class="formula rv" style="margin-top:18px">
-          <div class="f"><b>계좌 잔액</b><small>사용자가 포함한 계좌</small></div><span class="op" aria-label="빼기">−</span>
-          <div class="f"><b>예정 지출</b><small>이번 월급 기간에 나갈 돈</small></div><span class="op" aria-label="빼기">−</span>
-          <div class="f"><b>모아둘 돈</b><small>사용자가 따로 정한 금액</small></div><span class="op" aria-label="는">=</span>
-          <div class="f eq"><b>쓸 수 있는 돈</b><small>지금 소비 가능한 금액</small></div>
+        <p class="lab">Core Concept <small>가용금액 계산 구조</small></p>
+        <div class="eq">
+          <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"/><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M16 14h.01"/></svg></span><h3>계좌 잔액</h3><p>사용자가 포함한 계좌</p></div><span class="op">−</span>
+          <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></span><h3>예정 지출</h3><p>이번 월급 기간에 나갈 돈</p></div><span class="op">−</span>
+          <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11a7 6 0 0 1 12-3.2L20 7l-.6 3.4A5 5 0 0 1 20 12v2h-1.6a7 7 0 0 1-2.4 2.5V20h-3v-2.6a8 8 0 0 1-2 0V20H8v-3.2A6.5 6.5 0 0 1 5 11z"/><path d="M16 11h.01"/></svg></span><h3>남겨둘 돈</h3><p>사용자가 따로 정한 금액</p></div><span class="op">=</span>
+          <div class="card t"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6"/><path d="M15.5 9.3a6 6 0 1 1-6.2 6.2"/><path d="M9 6.5v5M7.5 8h2.5"/></svg></span><h3>쓸 수 있는 돈</h3><p>지금 소비 가능한 금액</p></div>
         </div>
-        <div class="card chipped rv" style="margin-top:40px">
-          <span class="chip">KEY FACTS</span>
-          <dl class="kv3">
-            <div><dt>기간</dt><dd>2026.09 – 현재<br>AI PM 부트캠프에서 시작해 지속 개발</dd></div>
-            <div><dt>범위</dt><dd>Flutter 앱 개발 중 / 합성 금융 데이터 기반<br>실제 금융기관 연동 진행중</dd></div>
-            <div><dt>출시 목표</dt><dd><strong>2027.02–03</strong><br>Google Play</dd></div>
-          </dl>
-        </div>
-        <div class="card chipped rv" style="margin-top:28px">
-          <span class="chip">TEAM<span class="ko">팀 구성 · 2명</span></span>
-          <div class="team">
-            <div><h3>소혜연 (팀장·리드 PM)</h3><ul class="dots"><li>제품 방향, 기능 우선순위 최종 결정</li><li>금융 계산 및 UX 정책, 요구사항 정의</li><li>Flutter 화면, 로컬 기능 구현 및 검증</li><li>AI 개발 결과 검수</li></ul></div>
-            <div><h3>팀원</h3><ul class="dots"><li>백엔드, DB, API</li><li>제품 정책·기획 논의 참여</li></ul></div>
+        <div class="g c2 ov2">
+          <div>
+            <p class="lab">Team <small>팀 구성 · 2명</small></p>
+            <div class="g c2 team">
+              <div><p class="who">소혜연 (팀장·리드 PM)</p><ul class="dots"><li>제품 방향, 기능 우선순위 최종 결정</li><li>금융 계산 및 UX 정책, 요구사항 정의</li><li>Flutter 화면, 로컬 기능 구현 및 검증</li><li>AI 개발 결과 검수</li></ul></div>
+              <div><p class="who">팀원</p><ul class="dots"><li>백엔드, DB, API</li><li>제품 정책·기획 논의 참여</li></ul></div>
+            </div>
+          </div>
+          <div class="vr">
+            <p class="lab">Key Facts</p>
+            <dl class="kv">
+              <div><dt>기간</dt><dd>2026.09 – 현재 · AI PM 부트캠프에서 시작해 지속 개발</dd></div>
+              <div><dt>범위</dt><dd>Flutter 앱 개발 중 / 합성 금융 데이터 기반 <br>실제 금융기관 연동 진행중</dd></div>
+              <div><dt>출시 목표</dt><dd>2027.02–03 Google Play</dd></div>
+            </dl>
           </div>
         </div>
       </div>
-      <figure class="rv" style="--d:.12s">
-        <div class="shot phone"><img src="assets/img/payse-home.webp" width="900" height="2000" loading="lazy" alt="PAYSE 앱 홈 화면, 쓸 수 있는 돈 표시"></div>
-      </figure>
+      <figure class="phone"><img src="assets/img/payse-home.webp" width="900" height="2000" alt="PAYSE 앱 홈 화면, 쓸 수 있는 돈 1,300,000원 표시" loading="lazy"></figure>
     </div>
   </div>
 </section>
 
-<!-- RESEARCH -->
-<section class="sec" id="research" aria-labelledby="t-re">
+<section class="sl" id="research">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 문제"><span class="on">PROBLEM</span><span>ACTION</span><span>RESULT</span></div>
-      <p class="kick">RESEARCH</p>
-      <h2 class="h2" id="t-re">계좌와 카드 정보를 한눈에 모아 봐도,<br class="br-lg"> 지금 얼마까지 써도 될지 바로 판단하기 어렵습니다.</h2>
-    </div>
-    <div class="two two-rs block">
-      <div class="rv">
-        <p class="lab">RESEARCH<span class="ko">문제 탐색</span></p>
-        <div class="stat2" style="margin-top:18px">
-          <div><p class="big-num">41<small>명</small></p><span>설문</span></div>
-          <div><p class="big-num">5<small>명</small></p><span>심층 인터뷰</span></div>
-        </div>
-        <p style="margin-top:18px;font-size:16px;color:var(--ink2)">월급생활자가 실제로 돈을 어떻게 관리하고 <b>소비를 어떻게 판단하는지</b> 확인했습니다.</p>
-        <p class="lab" style="margin:32px 0 6px">INSIGHT<span class="ko">조사에서 확인한 결과</span></p>
-        <ol class="ins">
-          <li><div class="t"><span class="n">01</span><b>금융정보 확인의 번거로움</b><span class="dots5" aria-label="인터뷰 5명 중 4명"><i></i><i></i><i></i><i></i><i class="off"></i><em>인터뷰 4/5</em></span></div><p>심층 인터뷰 5명 중 4명이 계좌, 카드사 앱, 가계부 등 여러 곳에서 금융정보를 따로 확인했습니다.</p></li>
-          <li><div class="t"><span class="n">02</span><b>소비 판단을 위한 직접 계산</b><span class="dots5" aria-label="인터뷰 5명 모두"><i></i><i></i><i></i><i></i><i></i><em>인터뷰 5/5</em></span></div><p>인터뷰 참여자 5명 모두 잔액 외에 예정 지출 및 다음 수입 등 여러 기준을 고려해 소비를 판단했지만, 실제 사용 가능한 금액은 직접 가늠하고 있었습니다.</p></li>
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Research</p><p class="chips"><span class="on">PROBLEM</span><span>ACTION</span><span>RESULT</span></p></div>
+    <h2 class="ttl">계좌와 카드 정보를 한눈에 모아 봐도, <br>지금 얼마까지 써도 될지 바로 판단하기 어렵습니다.</h2>
+    <div class="g c-37" style="grid-template-columns:1fr 1.45fr">
+      <div>
+        <p class="lab">Research <small>문제 탐색</small></p>
+        <div class="stats"><div><p class="cnt">41 <span>명</span></p><p class="note">설문</p></div><div><p class="cnt">5 <span>명</span></p><p class="note">심층 인터뷰</p></div></div>
+        <p class="body" style="padding-bottom:20px;border-bottom:1px solid var(--line)">월급생활자가 실제로 돈을 어떻게 관리하고 <b>소비를 어떻게 판단하는지</b> 확인했습니다.</p>
+        <p class="lab ac" style="margin-top:24px">Insight <small>조사에서 확인한 결과</small></p>
+        <ol class="nl plain ins">
+          <li><span class="n">01</span><div><h3>금융정보 확인의 번거로움 <span class="rate" aria-label="인터뷰 5명 중 4명"><span class="dt"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span> 인터뷰 4/5</span></h3><p>심층 인터뷰 5명 중 4명이 계좌, 카드사 앱, 가계부 등 여러 곳에서 금융정보를 따로 확인했습니다.</p></div></li>
+          <li><span class="n">02</span><div><h3>소비 판단을 위한 직접 계산 <span class="rate" aria-label="인터뷰 5명 모두"><span class="dt"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span> 인터뷰 5/5</span></h3><p>인터뷰 참여자 5명 모두 잔액 외에 예정 지출 및 다음 수입 등 여러 기준을 고려해 소비를 판단했지만, 실제 사용 가능한 금액은 직접 가늠하고 있었습니다.</p></div></li>
         </ol>
       </div>
-      <div class="rv" style="--d:.1s">
-        <p class="lab">PROBLEM FRAMING<span class="ko">쓸 수 있는 돈을 판단하려면 필요한 정보</span></p>
-        <div class="frame" style="margin-top:18px">
-          <ul>
-            <li><b>계좌 잔액</b><small>여러 계좌에 흩어진 돈</small></li>
-            <li><b>카드 사용·청구</b><small>다음 달에 나갈 카드대금</small></li>
-            <li><b>예정된 지출</b><small>고정비, 예정 결제</small></li>
-            <li><b>다음 월급일</b><small>다음 수입까지 남은 기간</small></li>
-          </ul>
-          <div class="to" aria-hidden="true">→</div>
-          <div class="q"><b>지금 얼마까지 써도 될까?</b><small>사용자가 직접 모아 계산 및 판단</small></div>
-        </div>
-        <p class="cap">금융정보는 앱과 계좌마다 흩어져 있어, <b>잔액만으로는 지금 소비해도 되는지 알기 어렵습니다.</b></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MVP TEST -->
-<section class="sec" id="mvp-test" aria-labelledby="t-mv">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 문제"><span class="on">PROBLEM</span><span>ACTION</span><span>RESULT</span></div>
-      <p class="kick">MVP TEST</p>
-      <h2 class="h2" id="t-mv">첫 MVP는 ‘쓸 수 있는 돈’이라는 개념은 전달했지만<br class="br-lg"> 소비 결정을 충분히 돕지 못했습니다.</h2>
-    </div>
-    <div class="block">
-      <p class="lab rv">WEB MVP USABILITY TEST<span class="ko">3명 · 공통 과업 수행</span></p>
-      <div class="task rv">
-        <div><span class="tn">TASK 01</span><h3>병원비 25만 원 반영</h3></div>
-        <div class="tflow">
-          <div class="s"><b>병원비 25만 원 지출</b><small>이미 발생한 지출</small></div><span class="to" aria-hidden="true">→</span>
-          <div class="s stuck"><small style="margin:0 0 4px">✕ 막힌 지점</small><b>‘예정 지출’에 잘못 등록</b></div><span class="to" aria-hidden="true">→</span>
-          <div class="s fail"><b>지출 반영 실패</b><small>가용금액에 반영 못함</small></div>
-        </div>
-        <p class="say">이미 발생한 지출을 통장 잔액에서 빼지 않고 앞으로 나갈 돈을 적는 <b>‘예정 지출’에 등록</b>했습니다.</p>
-      </div>
-      <div class="task rv">
-        <div><span class="tn">TASK 02</span><h3>130만 원 노트북 구매 판단</h3></div>
-        <div class="tflow">
-          <div class="s"><b>노트북 구매 검토</b></div><span class="to" aria-hidden="true">→</span>
-          <div class="s white"><b>가용금액 확인</b><div class="bars"><span>구매 예정 금액 <b>130만 원</b><i style="width:86.7%"></i></span><span class="b2">현재 사용 가능 금액 <b>150만 원</b><i></i></span></div></div><span class="to" aria-hidden="true">→</span>
-          <div class="s stuck"><b>구매 여부 판단 어려움</b><small>추가적인 소비 판단 근거 필요</small></div>
-        </div>
-        <p class="say">가용금액은 구매 금액보다 충분했지만, <b>그 숫자만으로는 구매 여부를 결정하기 어려웠습니다.</b></p>
-      </div>
-    </div>
-    <p class="keybar rv" style="margin-top:20px"><span class="en">KEY FINDING</span>필요한 지출을 반영하는 과정에서 막혔고, 가용금액을 확인한 뒤에도 소비 판단을 위한 근거가 부족했습니다.</p>
-  </div>
-</section>
-
-<!-- STRATEGY -->
-<section class="sec" id="strategy" aria-labelledby="t-st">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 행동"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></div>
-      <p class="kick">STRATEGY</p>
-      <h2 class="h2" id="t-st">단순 계산에 그치던 초기 MVP를<br class="br-lg"> ‘파악 → 판단 → 조정’ 구조로 재정의했습니다.</h2>
-    </div>
-    <div class="cmp rv" data-state="before">
-      <div class="seg" role="tablist" aria-label="사용자 여정 비교">
-        <button role="tab" aria-selected="true" data-to="before">BEFORE <span class="ko">초기 MVP</span></button>
-        <button role="tab" aria-selected="false" data-to="after">AFTER <span class="ko">재정의한 사용자 여정</span><span class="ping" aria-hidden="true"></span></button>
-      </div><span class="hint">눌러서 비교해 보세요</span>
-      <div class="panel">
-        <div class="strat-wrap">
-          <div class="strat-b">
-            <span class="s">금융 항목 직접 입력</span><span class="to" aria-hidden="true">→</span>
-            <span class="s">가용금액 계산</span><span class="to" aria-hidden="true">→</span>
-            <span class="s">결과 확인</span>
-            <span class="stop"><b>여기서 종료</b></span>
+      <div class="vr">
+        <p class="lab ac">Problem Framing <small>쓸 수 있는 돈을 판단하려면 필요한 정보</small></p>
+        <div class="frame">
+          <div class="fin">
+            <div class="card ctr"><h3>계좌 잔액</h3><p>여러 계좌에 흩어진 돈</p></div>
+            <div class="card ctr"><h3>카드 사용·청구</h3><p>다음 달에 나갈 카드대금</p></div>
+            <div class="card ctr"><h3>예정된 지출</h3><p>고정비, 예정 결제</p></div>
+            <div class="card ctr"><h3>다음 월급일</h3><p>다음 수입까지 남은 기간</p></div>
           </div>
-          <ol class="strat-a">
-            <li class="s on" style="--d:.05s"><span class="n">01</span><b>파악</b><small>내 돈의 현재 상태를 이해</small></li>
-            <li class="to" aria-hidden="true" style="--d:.15s">→</li>
-            <li class="s" style="--d:.22s"><span class="n">02</span><b>판단</b><small>지금 소비해도 되는지 판단</small></li>
-            <li class="to" aria-hidden="true" style="--d:.32s">→</li>
-            <li class="s" style="--d:.4s"><span class="n">03</span><b>조정</b><small>바뀐 상황에 맞춰 계획 수정</small></li>
-          </ol>
+          <div class="brkw"><svg class="brk" viewBox="0 0 60 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 37.5H24M0 112.5H24M0 187.5H24M0 262.5H24M24 37.5V262.5M24 150H52" fill="none" stroke="#bdbdbd" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg><i class="ah"></i></div>
+          <div class="card o t ctr q"><h3>지금 얼마까지 써도 될까?</h3><p class="ac">사용자가 직접 모아 계산 및 판단</p></div>
         </div>
-        <div class="caps">
-          <div class="cap-b" role="tabpanel" aria-label="BEFORE"><p>계산 결과를 보여주는 데서 끝나, 소비 결정까지 이어지지 않음</p></div>
-          <div class="cap-a" role="tabpanel" aria-label="AFTER"><p style="padding-top:22px;border-top:1px solid var(--line);font-size:clamp(16px,1.5vw,18px);color:var(--ink2)">계산 결과에서 끝나던 경험을 <b>소비 판단과 계획 조정까지</b> 이어지도록 바꿨습니다.</p></div>
-        </div>
+        <p class="desc ctr">금융정보는 앱과 계좌마다 흩어져 있어, <b>잔액만으로는 지금 소비해도 되는지 알기 어렵습니다.</b></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ROADMAP -->
-<section class="sec" id="roadmap" aria-labelledby="t-rm">
+<section class="sl" id="mvp-test">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 행동"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></div>
-      <p class="kick">ROADMAP</p>
-      <h2 class="h2" id="t-rm">앞 단계가 해결되어야 다음 단계가 의미가 있어,<br class="br-lg"> 순서에 맞춰 로드맵을 나눴습니다.</h2>
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · MVP Test</p><p class="chips"><span class="on">PROBLEM</span><span>ACTION</span><span>RESULT</span></p></div>
+    <h2 class="ttl">첫 MVP는 ‘쓸 수 있는 돈’이라는 개념은 전달했지만 <br>소비 결정을 충분히 돕지 못했습니다.</h2>
+    <p class="lab">Web MVP Usability Test <small>3명 · 공통 과업 수행</small></p>
+    <div class="g c2" style="gap:48px">
+      <div>
+        <p class="lab ac" style="margin:20px 0 6px">Task 01</p>
+        <p class="who">병원비 25만 원 반영</p>
+        <div class="hflow tasks">
+          <div class="card"><h3>병원비 25만 원 지출</h3><p>이미 발생한 지출</p></div><span class="hl-sep">›</span>
+          <div class="card yel"><p class="x">✕ 막힌 지점</p><h3>‘예정 지출’에 잘못 등록</h3></div><span class="hl-sep">›</span>
+          <div class="card d"><h3 class="mute">지출 반영 실패</h3><p>가용금액에 반영 못함</p></div>
+        </div>
+        <p class="desc">이미 발생한 지출을 통장 잔액에서 빼지 않고 앞으로 나갈 돈을 적는 <b>‘예정 지출’에 등록</b>했습니다.</p>
+      </div>
+      <div class="vr">
+        <p class="lab ac" style="margin:20px 0 6px">Task 02</p>
+        <p class="who">130만 원 노트북 구매 판단</p>
+        <div class="hflow tasks">
+          <div class="card"><h3>노트북 구매 검토</h3><p>구매 예정 금액 130만 원</p></div><span class="hl-sep">›</span>
+          <div class="card"><h3>가용금액 확인</h3><p>현재 사용 가능 금액 150만 원</p></div><span class="hl-sep">›</span>
+          <div class="card yel"><h3>구매 여부 판단 어려움</h3><p>추가적인 소비 판단 근거 필요</p></div>
+        </div>
+        <p class="desc">가용금액은 구매 금액보다 충분했지만, <b>그 숫자만으로는 구매 여부를 결정하기 어려웠습니다.</b></p>
+      </div>
     </div>
-    <div class="two two-rm block">
-      <div class="rv">
-        <p class="lab" style="margin-bottom:18px">DEPENDENCY<span class="ko">기능 의존관계</span></p>
+    <div class="kfb"><p class="lab ac">Key Finding</p><p>필요한 지출을 반영하는 과정에서 막혔고, 가용금액을 확인한 뒤에도 소비 판단을 위한 근거가 부족했습니다.</p></div>
+  </div>
+</section>
+
+<section class="sl" id="strategy">
+  <div class="wrap">
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Strategy</p><p class="chips"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
+    <h2 class="ttl">단순 계산에 그치던 초기 MVP를 <br>‘파악 → 판단 → 조정’ 구조로 재정의했습니다.</h2>
+    <p class="lab">Before <small>초기 MVP</small></p>
+    <div class="before-mvp">
+      <div class="hflow">
+        <div class="card w ln ctr"><h3>금융 항목 직접 입력</h3></div><span class="hl-sep">›</span>
+        <div class="card w ln ctr"><h3>가용금액 계산</h3></div><span class="hl-sep">›</span>
+        <div class="card w ln ctr"><h3>결과 확인</h3></div>
+      </div>
+      <span class="dash" aria-hidden="true"></span>
+      <div class="end"><h3>여기서 종료</h3><p class="note">계산 결과를 보여주는 데서 끝나, 소비 결정까지 이어지지 않음</p></div>
+    </div>
+    <div class="down-arr" aria-hidden="true"><span class="arr"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></span></div>
+    <div class="g c-37 aft" style="align-items:center">
+      <div><p class="lab ac">After <small>재정의한 사용자 여정</small></p><p class="body">계산 결과에서 끝나던 경험을 <b>소비 판단과 계획 조정까지 이어지도록</b> 바꿨습니다.</p></div>
+      <div class="hflow">
+        <div class="card yel"><p class="sn">01</p><h3>파악</h3><p>내 돈의 현재 상태를 이해</p></div><span class="hl-sep">›</span>
+        <div class="card"><p class="sn">02</p><h3>판단</h3><p>지금 소비해도 되는지 판단</p></div><span class="hl-sep">›</span>
+        <div class="card"><p class="sn">03</p><h3>조정</h3><p>바뀐 상황에 맞춰 계획 수정</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sl" id="roadmap">
+  <div class="wrap">
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Roadmap</p><p class="chips"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
+    <h2 class="ttl">앞 단계가 해결되어야 다음 단계가 의미가 있어, <br>순서에 맞춰 로드맵을 나눴습니다.</h2>
+    <div class="g c-73" style="grid-template-columns:1.9fr 1fr">
+      <div>
+        <p class="lab">Dependency <small>기능 의존관계</small></p>
         <ol class="dep">
-          <li class="on"><div class="box" style="--h:130px"><b><span>01</span>파악</b><p>금융정보 수집과 가용금액 계산</p></div><p class="ver">v0.5–0.6 <span>핵심 기능 구현</span></p></li>
-          <li><div class="box" style="--h:180px"><svg class="dep-ar" viewBox="0 0 48 40" aria-hidden="true"><path d="M5 37 C3 18 16 8 38 8" stroke-dasharray="3 4"/><path d="M32 3 L39 8 L33 13"/></svg><b><span>02</span>판단</b><p>확인된 금융정보로 소비 영향 분석, LLM 판단 지원</p></div><p class="ver">v0.7–0.8 <span>개발 진행 중</span></p></li>
-          <li><div class="box" style="--h:230px"><svg class="dep-ar" viewBox="0 0 48 40" aria-hidden="true"><path d="M5 37 C3 18 16 8 38 8" stroke-dasharray="3 4"/><path d="M32 3 L39 8 L33 13"/></svg><b><span>03</span>조정</b><p>바뀐 결과를 바탕으로 계획 수정 지원</p></div><p class="ver">v0.9 <span>개발 진행 중</span></p></li>
+          <li class="on"><span class="n">01</span><b>파악</b><span class="d">금융정보 수집과 가용금액 계산</span><span class="v">v0.5–0.6</span><span class="s">핵심 기능 구현</span></li>
+          <li><span class="n">02</span><b>판단</b><span class="d">확인된 금융정보로 소비 영향 분석, LLM 판단 지원</span><span class="v">v0.7–0.8</span><span class="s">개발 진행 중</span></li>
+          <li><span class="n">03</span><b>조정</b><span class="d">바뀐 결과를 바탕으로 계획 수정 지원</span><span class="v">v0.9</span><span class="s">개발 진행 중</span></li>
         </ol>
       </div>
-      <div class="card rv" style="--d:.1s;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)">
-        <p class="lab" style="margin-bottom:14px">WHY THIS ORDER<span class="ko">로드맵을 정한 기준</span></p>
-        <p class="why lead2" style="font-size:16.5px;font-weight:700;line-height:1.5;padding-bottom:12px">점수화된 우선순위 대신 기능 간 의존관계와 사용자 경험으로 결정</p>
+      <div class="vr">
+        <p class="lab ac">Why This Order <small>로드맵을 정한 기준</small></p>
         <ul class="why">
-          <li class="on"><span>파악이 번거로우면 판단, 조정도 가치가 없어 <b>파악을 가장 먼저</b></span></li>
-          <li><span>미래 변동 대응을 먼저 넣으면 초기 경험이 복잡해져 <b>조정은 마지막</b></span></li>
+          <li>점수화된 우선순위 대신 <b>기능 간 의존관계와 사용자 경험</b>으로 결정</li>
+          <li>파악이 번거로우면 판단, 조정도 가치가 없어 <b>파악을 가장 먼저</b></li>
+          <li>미래 변동 대응을 먼저 넣으면 초기 경험이 복잡해져 <b>조정은 마지막</b></li>
         </ul>
       </div>
     </div>
-    <div class="block rv">
-      <p class="lab">ROADMAP<span class="ko">개발 상태</span></p>
-      <div class="rm" data-watch style="padding-top:72px;padding-bottom:76px">
-        <div class="trk">
-          <span class="sg done"><span>파악 · v0.5-v0.6 · 핵심 기능 구현</span></span>
-          <span class="sg doing"><span>판단 · 조정 · v0.7-v0.9 · 개발 중</span></span>
-          <span class="sg plan"><span style="bottom:44px">v1.0 · 통합 QA · Google Play 출시 목표</span></span>
-          <span class="now"><span style="top:52px">현재 (2026.12)</span></span>
-        </div>
-        <div class="ticks" aria-hidden="true"><i style="--p:0%;translate:0 0">2026.09</i><i style="--p:16.67%">10</i><i style="--p:33.33%">11</i><i style="--p:50%">12</i><i style="--p:66.67%">2027.01</i><i style="--p:83.33%">02</i><i style="--p:100%;translate:-100% 0">03</i></div>
-      </div>
+    <div class="rm">
+      <p class="lab">Roadmap <small>개발 상태</small></p>
+      <div class="rm-bars"><span class="b1">파악 · v0.5–v0.6 · 핵심 기능 구현</span><span class="b2">판단 · 조정 · v0.7–v0.9 · 개발 중</span><span class="b3">v1.0 · 통합 QA · Google Play 출시 목표</span></div>
+      <div class="rm-axis"><span style="left:0">2026.09</span><span style="left:14.3%">10</span><span style="left:28.6%">11</span><span style="left:42.9%">12</span><span style="left:57.1%">2027.01</span><span style="left:71.4%">02</span><span style="left:85.7%">03</span><i class="now"></i><b class="now-lab">현재 (2026.12)</b></div>
     </div>
   </div>
 </section>
 
-<!-- BUILD -->
-<section class="sec" id="build" aria-labelledby="t-bu">
+<section class="sl" id="build">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 행동"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></div>
-      <p class="kick">BUILD</p>
-      <h2 class="h2" id="t-bu">합성 금융 데이터를 연동해<br class="br-lg"> 계좌와 거래 내역, 쓸 수 있는 돈 계산 흐름을 구현했습니다.</h2>
-    </div>
-    <div class="bld block">
-      <div class="rv">
-        <p class="lab" style="margin-bottom:18px">DATA FLOW<span class="ko">데이터 흐름과 담당 범위</span></p>
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Build</p><p class="chips"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
+    <h2 class="ttl">합성 금융 데이터를 연동해 <br>계좌와 거래 내역, 쓸 수 있는 돈 계산 흐름을 구현했습니다.</h2>
+    <div class="g c-73" style="grid-template-columns:1.6fr 1fr">
+      <div>
+        <p class="lab">Data Flow <small>데이터 흐름과 담당 범위</small></p>
         <div class="dflow">
-          <div class="nodes">
-            <div class="nd"><i>DB</i><b>합성 금융 데이터 서버</b><small>실제 금융기관 데이터 양식을 바탕으로 가상으로 생성된 데이터</small></div>
-            <div class="nd"><i>API</i><b>API</b><small>실제 마이데이터 활용을 고려한 형식 및 인터페이스</small></div>
-            <div class="nd on"><i>APP</i><b>Flutter 앱</b><small>Android 기기에서 실행 및 검증</small></div>
-          </div>
-          <div class="own"><div>팀원 · 백엔드·DB·API</div><div class="me">소혜연 · 화면·로컬 기능·검증</div></div>
+          <div class="ctr"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><h3>합성 금융 데이터 서버</h3><p>실제 금융기관 데이터 양식을 <br>바탕으로 가상으로 생성된 데이터</p></div>
+          <span class="harr"></span>
+          <div class="ctr"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2v2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2v2a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1"/></svg></span><h3>API</h3><p>실제 마이데이터 활용을 <br>고려한 형식 및 인터페이스</p></div>
+          <span class="harr"></span>
+          <div class="ctr"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h3>Flutter 앱</h3><p>Android 기기에서 <br>실행 및 검증</p></div>
         </div>
-        <p class="lab" style="margin-top:36px">IMPLEMENTED<span class="ko">구현한 기능</span></p>
-        <ul class="feat">
-          <li><i>1</i>계좌·카드 관리</li>
-          <li><i>2</i>통합 거래 내역</li>
-          <li><i>3</i>쓸 수 있는 돈 계산</li>
-          <li><i class="o" aria-hidden="true"></i>예정 지출·모아둘 돈 설정</li>
-        </ul>
+        <div class="owner"><p class="o1"><b>팀원 담당</b> <br>백엔드 · DB · API</p><p class="o2"><b>소혜연 담당</b> <br>Flutter 화면 · 로컬 기능 · 검증</p></div>
+        <p class="lab ac" style="margin-top:32px">Implemented <small>구현한 기능</small></p>
+        <ol class="impl"><li><i>1</i>계좌·카드 관리</li><li><i>2</i>통합 거래 내역</li><li><i>3</i>쓸 수 있는 돈 계산</li><li><i>4</i>예정 지출·모아둘 돈 설정</li></ol>
         <p class="note">*실제 마이데이터 연동은 아직 하지 않았으며, 실제 금융 데이터 연동은 개발 진행 중입니다.</p>
       </div>
-      <div class="phones rv" style="--d:.12s">
-        <figure><div class="shot phone"><img src="assets/img/payse-transactions.webp" width="900" height="2000" loading="lazy" alt="PAYSE 계좌·카드 탭의 통합 거래 내역 화면"></div><figcaption>1 계좌·카드 · 2 통합 거래 내역</figcaption></figure>
-        <figure><div class="shot phone"><img src="assets/img/payse-home2.webp" width="900" height="2000" loading="lazy" alt="PAYSE 홈 화면의 쓸 수 있는 돈 계산"></div><figcaption>3 쓸 수 있는 돈 계산</figcaption></figure>
+      <div class="vr phones">
+        <figure class="phone mk"><img src="assets/img/payse-transactions.webp" width="900" height="2000" alt="PAYSE 계좌·카드 탭의 통합 거래 내역 화면" loading="lazy"><i style="top:6%;left:40%">1</i><i style="top:40%;left:-4%">2</i></figure>
+        <figure class="phone mk"><img src="assets/img/payse-home2.webp" width="900" height="2000" alt="PAYSE 홈 화면의 쓸 수 있는 돈 계산" loading="lazy"><i style="top:20%;right:-4%">3</i><i style="top:46%;left:-4%">4</i></figure>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CALCULATION POLICY -->
-<section class="sec" id="calculation-policy" aria-labelledby="t-cp">
+<section class="sl" id="calculation-policy">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 행동"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></div>
-      <p class="kick">CALCULATION POLICY</p>
-      <h2 class="h2" id="t-cp">정보 부족이나 중복 차감으로 쓸 수 있는 돈이 틀리지 않도록<br class="br-lg"> 상황에 따라 계산 예외 정책을 세웠습니다.</h2>
-    </div>
-    <div class="block">
-      <div class="tree rv">
-        <span class="chip ac">POLICY 01<span class="ko">정보 부족</span></span>
-        <div class="body">
-          <div><p class="qn">월급 구간을 특정할 입금 근거가 있는가?</p></div>
-          <ul class="br">
-            <li><span class="yn">YES</span><div class="o"><b>확인된 정보로 계산</b><small>쓸 수 있는 돈 표시</small></div></li>
-            <li class="on"><span class="yn">NO</span><div class="o"><b>‘계산 불가(정보 부족)’ 표시</b><small>추정액은 보여주지 않고 확인된 잔액은 구분해 제공</small></div></li>
-          </ul>
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Calculation Policy</p><p class="chips"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
+    <h2 class="ttl">정보 부족이나 중복 차감으로 쓸 수 있는 돈이 틀리지 않도록 <br>상황에 따라 계산 예외 정책을 세웠습니다.</h2>
+    <div class="g c2" style="gap:48px">
+      <div>
+        <p class="lab ac">Policy 01 <small>정보 부족</small></p>
+        <div class="dtree p1">
+          <span class="pillbox">월급 구간을 특정할 입금 근거가 있는가?</span>
+          <div class="yn" aria-hidden="true"><span class="y"><b>YES</b></span><span class="n"><b>NO</b></span></div>
+          <div class="two"><div class="card ctr"><h3>확인된 정보로 계산</h3><p>쓸 수 있는 돈 표시</p></div><div class="card yel ln ctr"><h3>‘계산 불가(정보 부족)’ 표시</h3><p>추정액은 보여주지 않고 <br>확인된 잔액은 구분해 제공</p></div></div>
         </div>
       </div>
-      <div class="tree rv">
-        <span class="chip ac">POLICY 02<span class="ko">카드대금 중복 차감</span></span>
-        <p class="pre">카드 사용 · 청구금액 → 예정 지출로 반영</p>
-        <div class="body">
-          <div><p class="qn">실제 카드대금 출금이 연결됐는가?</p><p class="post">금액과 날짜가 같다는 이유만으로 임의 병합하지 않음</p></div>
-          <ul class="br">
-            <li class="on"><span class="yn">YES</span><div class="o"><b>그만큼 예정 지출에서 제외</b><small>이미 잔액에 반영된 출금을 이중 차감하지 않음</small></div></li>
-            <li><span class="yn">NO</span><div class="o"><b>예정 지출로 유지</b><small>아직 나가지 않은 돈으로 계속 반영</small></div></li>
-          </ul>
+      <div class="vr">
+        <p class="lab ac">Policy 02 <small>카드대금 중복 차감</small></p>
+        <div class="dtree">
+          <p class="note ctr" style="margin-bottom:6px">카드 사용 · 청구금액 → 예정 지출로 반영</p>
+          <span class="pillbox">실제 카드대금 출금이 연결됐는가?</span>
+          <div class="yn" aria-hidden="true"><span class="y"><b>YES</b></span><span class="n"><b>NO</b></span></div>
+          <div class="two"><div class="card yel ln ctr"><h3>그만큼 예정 지출에서 제외</h3><p>이미 잔액에 반영된 출금을 <br>이중 차감하지 않음</p></div><div class="card ctr"><h3>예정 지출로 유지</h3><p>아직 나가지 않은 돈으로 계속 반영</p></div></div>
+          <p class="note ctr" style="margin-top:14px">금액과 날짜가 같다는 이유만으로 임의 병합하지 않음</p>
         </div>
       </div>
     </div>
-    <div class="block">
-      <p class="lab rv">OTHER POLICIES</p>
-      <div class="two">
-        <div class="card rv"><h3 style="font-size:17px;font-weight:700">월급일 당일, 입금 전 예정 지출</h3><p style="margin-top:8px;font-size:15px;color:var(--ink2)">일부 예정 지출을 ‘반영 대기’로 구분하고 이유를 설명 · 실제 출금을 숨기거나 0으로 보정하지 않음</p></div>
-        <div class="card rv" style="--d:.08s"><h3 style="font-size:17px;font-weight:700">예금·적금 포함 여부</h3><p style="margin-top:8px;font-size:15px;color:var(--ink2)">기본 제외, 포함 계좌는 사용자가 직접 선택 · 실제 출금 가능액을 보장하지 않는다고 고지</p></div>
-      </div>
+    <div class="other">
+      <p class="lab" style="margin:0">Other Policies</p>
+      <div><h3>월급일 당일, 입금 전 예정 지출</h3><p>일부 예정 지출을 ‘반영 대기’로 구분하고 이유를 설명 · 실제 출금을 숨기거나 0으로 보정하지 않음</p></div>
+      <div><h3>예금·적금 포함 여부</h3><p>기본 제외, 포함 계좌는 사용자가 직접 선택 · 실제 출금 가능액을 보장하지 않는다고 고지</p></div>
     </div>
   </div>
 </section>
 
-<!-- AI DEV QA -->
-<section class="sec" id="ai-dev-qa" aria-labelledby="t-aq">
+<section class="sl" id="ai-dev-qa">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 행동, 결과"><span>PROBLEM</span><span class="on">ACTION</span><span class="on">RESULT</span></div>
-      <p class="kick">AI DEV QA</p>
-      <h2 class="h2" id="t-aq">AI가 만든 계산 로직을 교차 검증해<br class="br-lg"> 정책과 다르게 동작하는 결함을 찾아 고쳤습니다.</h2>
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · AI Dev QA</p><p class="chips"><span>PROBLEM</span><span class="on">ACTION</span><span class="on">RESULT</span></p></div>
+    <h2 class="ttl">AI가 만든 계산 로직을 교차 검증해 <br>정책과 다르게 동작하는 결함을 찾아 고쳤습니다.</h2>
+    <p class="lab ac">Process <small>검증 및 수정 흐름</small></p>
+    <div class="lanes">
+      <span class="who-pm">PM</span>
+      <span class="who-ai">AI</span>
+      <span class="st" style="grid-area:1/2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6"/></svg></span>요구사항 · 정책</span>
+      <i class="elb e1" aria-hidden="true"></i>
+      <span class="st" style="grid-area:2/4"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>Claude 구현</span>
+      <i class="ha" style="grid-area:2/5" aria-hidden="true"></i>
+      <span class="st" style="grid-area:2/6"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3M8.5 11l1.8 1.8 3.2-3.6"/></svg></span>Codex 교차 리뷰</span>
+      <i class="elb e2" aria-hidden="true"></i>
+      <span class="st" style="grid-area:1/8"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15l12-7.5z"/></svg></span>실기기·시나리오 테스트</span>
+      <i class="ha" style="grid-area:1/9" aria-hidden="true"></i>
+      <span class="st" style="grid-area:1/10"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></span>수정 요청</span>
+      <i class="elb e3" aria-hidden="true"></i>
+      <span class="st fin" style="grid-area:1/12/3/13"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></span>회귀 검증</span>
     </div>
-    <div class="block">
-      <p class="lab rv" style="margin-bottom:18px">PROCESS</p>
-      <ol class="lanes rv">
-        <li class="ln" style="grid-column:1;grid-row:1" aria-hidden="true">PM</li>
-        <li class="ln" style="grid-column:1;grid-row:2" aria-hidden="true">AI</li>
-        <li class="st pm" data-i="PM" style="grid-column:2;grid-row:1">요구사항·정책</li>
-        <li class="cn dn" style="grid-column:3" aria-hidden="true"><i></i></li>
-        <li class="st" data-i="AI" style="grid-column:4;grid-row:2">Claude 구현</li>
-        <li class="cn rt" style="grid-column:5;grid-row:2" aria-hidden="true"><i></i></li>
-        <li class="st" data-i="AI" style="grid-column:6;grid-row:2">Codex 교차 리뷰</li>
-        <li class="cn up" style="grid-column:7" aria-hidden="true"><i></i></li>
-        <li class="st pm" data-i="PM" style="grid-column:8;grid-row:1">실기기·시나리오 테스트</li>
-        <li class="cn rt" style="grid-column:9;grid-row:1" aria-hidden="true"><i></i></li>
-        <li class="st pm" data-i="PM" style="grid-column:10;grid-row:1">수정 요청</li>
-        <li class="cn mid" style="grid-column:11" aria-hidden="true"><i></i></li>
-        <li class="st end" style="grid-column:12">회귀 검증</li>
-      </ol>
-    </div>
-    <div class="block">
-      <p class="lab rv" style="margin-bottom:18px">CASE<span class="ko">정책과 다른 동작 2건</span></p>
-      <div class="cases">
-        <div class="case rv">
-          <h3>CASE 01 · 정보 부족 사유 누락</h3>
-          <p>월급 정보와 카드 결제일이 모두 없을 때, 먼저 발생한 사유가 사라지는 문제</p>
-          <div class="ba">
-            <div><span class="sg2" aria-hidden="true">−</span><div><small>BEFORE · 발견한 오류</small><b>여러 원인 중 마지막 사유만 남음</b></div></div>
-            <div class="af"><span class="sg2" aria-hidden="true">+</span><div><small>AFTER · 수정 기준</small><b>정보 부족 사유를 모두 유지</b><p>여러 사유가 겹쳐도 누락되지 않도록 수정하고 재현 테스트로 확인 및 검증</p></div></div>
-          </div>
-        </div>
-        <div class="case rv" style="--d:.08s">
-          <h3>CASE 02 · 잘못된 계산 상태 표시</h3>
-          <p>출금일 정보는 있지만 월급일을 몰라 이 지출이 다음 월급 전에 나가는지 알 수 없는 상황</p>
-          <div class="ba">
-            <div><span class="sg2" aria-hidden="true">−</span><div><small>BEFORE · 발견한 오류</small><b>계산할 수 없는데도 ‘반영됨’으로 표시</b></div></div>
-            <div class="af"><span class="sg2" aria-hidden="true">+</span><div><small>AFTER · 수정 기준</small><b>‘구간 미정’ 상태를 추가해 네 가지로 구분</b><p>판단할 근거가 없으면 임의로 반영하지 않도록 상태 표시 기준 수립</p><p class="states">계산 상태 <span>반영됨</span><span>일정 모름</span><span>범위 밖</span><span class="on">구간 미정</span></p></div></div>
-          </div>
-        </div>
+    <p class="note lanes-m">PM 요구사항 · 정책 → AI Claude 구현 → Codex 교차 리뷰 → PM 실기기·시나리오 테스트 → 수정 요청 → 회귀 검증</p>
+    <p class="lab ac" style="margin-top:36px;padding-top:24px;border-top:1px solid var(--line)">Case <small>정책과 다른 동작 사례 2건</small></p>
+    <div class="g c2" style="gap:48px">
+      <div class="case">
+        <p class="cn">01</p><div><h3>정보 부족 사유 누락</h3><p class="note">월급 정보와 카드 결제일이 모두 없을 때, 먼저 발생한 사유가 사라지는 문제</p></div>
+        <dl><div><dt>BEFORE</dt><dd>여러 원인 중 마지막 사유만 남음</dd></div><div><dt class="ac">AFTER</dt><dd><b>정보 부족 사유를 모두 유지</b><span class="note">여러 사유가 겹쳐도 누락되지 않도록 수정하고, 재현 테스트로 확인 및 검증</span></dd></div></dl>
+      </div>
+      <div class="case vr">
+        <p class="cn">02</p><div><h3>잘못된 계산 상태 표시</h3><p class="note">출금일 정보는 있지만 월급일을 몰라, 이 지출이 다음 월급 전에 나가는지 알 수 없는 상황</p></div>
+        <dl><div><dt>BEFORE</dt><dd>계산할 수 없는데도 ‘반영됨’으로 표시</dd></div><div><dt class="ac">AFTER</dt><dd><b>‘구간 미정’ 상태를 추가해 네 가지로 구분</b><span class="note">판단할 근거가 없으면 임의로 반영하지 않도록 상태 표시 기준 수립</span>
+          <span class="states"><span class="note">계산 상태</span><span>반영됨</span><span class="on">구간 미정</span><span>일정 모름</span><span>범위 밖</span></span></dd></div></dl>
       </div>
     </div>
-    <p class="keybar rv" style="margin-top:20px"><span class="en">검증 결과</span>자체 테스트 79개 통과 후 교차 리뷰에서 결함 2건 발견 → 회귀 테스트 4개를 추가해 수정 및 검증</p>
+    <p class="strip"><span class="lab">Result</span>자체 테스트 79개 통과 후, 직접 시나리오 테스트에 Codex 교차 리뷰를 함께 활용해 결함 2건 발견 → 회귀 테스트 4개를 추가해 수정 및 검증</p>
   </div>
 </section>
 
-<!-- STATUS -->
-<section class="sec" id="status" aria-labelledby="t-sa">
+<section class="sl" id="status">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="prs" aria-label="이 구역의 단계: 결과"><span>PROBLEM</span><span>ACTION</span><span class="on">RESULT</span></div>
-      <p class="kick">STATUS</p>
-      <h2 class="h2" id="t-sa">핵심 ‘파악’ 기능을 구현했고<br class="br-lg"> 판단·조정과 실제 데이터 연동은 개발 중입니다.</h2>
+    <div class="sl-h"><p class="eyebrow">Project 03 · PAYSE · Status</p><p class="chips"><span>PROBLEM</span><span>ACTION</span><span class="on">RESULT</span></p></div>
+    <h2 class="ttl">핵심 ‘파악’ 기능을 구현했고 <br>판단·조정과 실제 데이터 연동은 개발 중입니다.</h2>
+    <div class="stat3">
+      <div class="card"><p class="lab ac ib-lab"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></span>Done <small>구현 완료</small></p><ul><li>계좌·카드 관리</li><li>통합 거래 내역</li><li>쓸 수 있는 돈 계산</li><li>예정 지출·모아둘 돈 설정</li></ul></div>
+      <div class="card"><p class="lab ib-lab"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11A8 8 0 0 0 5.6 6.6L3.5 9"/><path d="M3.5 4v5h5"/><path d="M4 13a8 8 0 0 0 14.4 4.4l2.1-2.4"/><path d="M20.5 20v-5h-5"/></svg></span>In Progress <small>개발 진행 중</small></p><ul><li>소비 영향 시뮬레이션</li><li>지출 계획 조정</li><li>LLM 기반 소비 판단 지원</li><li>실제 금융 데이터 연동</li></ul></div>
+      <div class="card"><p class="lab ib-lab"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></span>Planned <small>출시 목표</small></p><p class="cnt" style="margin-top:6px">2027.02–03</p><p class="body">Google Play 출시 목표</p></div>
     </div>
-    <ul class="status3 block">
-      <li class="done rv"><p class="lab">DONE<span class="ko">구현 완료</span></p><div class="hb"></div><ul><li>계좌·카드 관리</li><li>통합 거래 내역</li><li>쓸 수 있는 돈 계산</li><li>예정 지출·모아둘 돈 설정</li></ul></li>
-      <li class="doing rv" style="--d:.08s"><p class="lab">IN PROGRESS<span class="ko">개발 진행 중</span></p><div class="hb"></div><ul><li>소비 영향 시뮬레이션</li><li>지출 계획 조정</li><li>LLM 기반 소비 판단 지원</li><li>실제 금융 데이터 연동</li></ul></li>
-      <li class="plan rv" style="--d:.16s"><p class="lab">PLANNED<span class="ko">출시 목표</span></p><div class="hb"></div><strong>2027.02–03</strong><span>Google Play 출시 목표</span></li>
-    </ul>
-    <ol class="roles">
-      <li class="rv"><span class="num">01</span><h3>제품 전략·우선순위</h3><p class="desc">파악 → 판단 → 조정으로 재정의하고 의존관계에 따라 단계와 버전을 나눠 최종 결정</p><div class="out"><span class="tg">OUTPUT<span class="ko">산출물</span></span><p>사용자 여정, 버전별 로드맵 <a href="#strategy">STRATEGY–ROADMAP 보기</a></p></div></li>
-      <li class="rv"><span class="num">02</span><h3>금융 계산·UX 정책</h3><p class="desc">입금 전 지출, 정보 부족, 카드대금 중복, 예적금 포함 등 예외 상황의 계산 및 표시 정책 수립</p><div class="out"><span class="tg">OUTPUT<span class="ko">산출물</span></span><p>정책 결정 기록 <a href="#calculation-policy">CALCULATION POLICY 보기</a></p></div></li>
-      <li class="rv"><span class="num">03</span><h3>Flutter 구현·AI 결과 검수</h3><p class="desc">화면·로컬 기능을 구현하고 AI가 만든 계산 로직을 실기기·시나리오로 검수</p><div class="out"><span class="tg">OUTPUT<span class="ko">산출물</span></span><p>PR #93 <a href="#ai-dev-qa">AI DEV QA 보기</a></p></div></li>
+    <ol class="scope">
+      <li><span class="n">01</span><h3>제품 전략·우선순위</h3><p>파악 → 판단 → 조정으로 재정의하고 의존관계에 따라 단계와 버전을 나눠 최종 결정</p>
+        <div class="out"><p class="lab">Output · 산출물</p><p>사용자 여정, 버전별 로드맵 (<a class="ref" href="#strategy">Strategy</a>–<a class="ref" href="#roadmap">Roadmap</a>)</p></div></li>
+      <li><span class="n">02</span><h3>금융 계산·UX 정책</h3><p>입금 전 지출, 정보 부족, 카드대금 중복, 예적금 포함 등 예외 상황의 계산 및 표시 정책 수립</p>
+        <div class="out"><p class="lab">Output · 산출물</p><p>정책 결정 기록 (<a class="ref" href="#calculation-policy">Calculation Policy</a>)</p></div></li>
+      <li><span class="n">03</span><h3>Flutter 구현·AI 결과 검수</h3><p>화면·로컬 기능을 구현하고 AI가 만든 계산 로직을 실기기·시나리오로 검수 <br>주 2회 정기 미팅, 4주 단위 상세 일정, Git 협업으로 개발 지속</p>
+        <div class="out"><p class="lab">Output · 산출물</p><p>PR #93 (<a class="ref" href="#ai-dev-qa">AI Dev QA</a>)</p></div></li>
     </ol>
-    <p class="note rv">주 2회 정기 미팅, 4주 단위 상세 일정, Git 협업으로 개발 지속</p>
-
-    <div class="next">
-      <a class="btn" href="#top">맨 위로</a>
-      <a class="nx" href="index.html#closing" style="text-decoration:none">마무리<b style="color:var(--ink)">THANK YOU →</b></a>
-    </div>
   </div>
 </section>
 
+<a class="next wrap" href="index.html#thank-you"><p class="lab">Thank You</p><h3>처음으로 →</h3></a>
 </main>
-
-<script src="assets/site.js?v=a4656ed7"></script>
+<footer class="pfoot"><div class="wrap"><span>SO HYEYEON · PM PORTFOLIO</span><span><a href="tel:010-6639-2160">010-6639-2160</a> · <a href="mailto:hyeyeonso.s2@gmail.com">hyeyeonso.s2@gmail.com</a></span></div></footer>
+<script src="assets/site.js?v=744e8f1a"></script>
 </body>
 </html>
