@@ -601,3 +601,54 @@ body[data-proj="payse"] .scope > li { grid-template-columns: 56px 180px 1fr 316p
   body:not([data-proj=""]) .toc { display: none; }
   body:not([data-proj=""]) main > section.sl:not(.cover):not(#overview) { display: none; }
 }
+
+/* ───────── 여기부터가 About 섹션 전용 스타일 ───────── */
+.about { word-break: keep-all; padding: 88px 0 80px; border-bottom: 1px solid var(--line); scroll-margin-top: 64px; }
+.about .ab-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 0; margin-top: 56px; }
+.about .ab-l { padding-right: 56px; }
+.about .ab-r { padding-left: 56px; border-left: 1px solid var(--line); }
+.about .ab-lead { font-size: clamp(24px, 2.5vw, 34px); line-height: 1.34; font-weight: 700; letter-spacing: -.03em; }
+.about .ab-sub { margin-top: 24px; font-size: 15px; line-height: 1.8; color: var(--ink2); max-width: 30em; }
+.about .ab-meta { margin-top: 40px; border-top: 1px solid var(--ink); }
+.about .ab-meta > div { display: grid; grid-template-columns: 84px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.about .ab-meta dt { font-size: 11px; font-weight: 700; letter-spacing: .14em; color: var(--mute); text-transform: uppercase; padding-top: 3px; }
+.about .ab-meta > div:last-child { border-bottom: 0; }
+.about .ab-meta dd small { display: block; font-size: 12px; color: var(--mute); margin-top: 1px; }
+
+.about .ab-proof { border-top: 1px solid var(--ink); }
+.about .ab-proof li { display: grid; grid-template-columns: 40px 1fr auto; gap: 8px 16px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.about .ab-proof li:last-child { padding-bottom: 40px; }
+.about .ab-proof .n { font-size: 13px; font-weight: 700; color: var(--mute2); }
+.about .ab-proof h3 { font-size: 19px; font-weight: 700; letter-spacing: -.02em; }
+.about .ab-proof p { grid-column: 2 / 4; max-width: 34em; font-size: 14px; color: var(--ink2); line-height: 1.65; }
+.about .ab-proof .fig { grid-row: 1; grid-column: 3; text-align: right; font-size: 24px; font-weight: 700; letter-spacing: -.02em; line-height: 1.2; white-space: nowrap; }
+.about .ab-proof .fig small { display: block; font-size: 11px; font-weight: 500; color: var(--mute); letter-spacing: 0; margin-top: 2px; }
+
+.about .ab-scope { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); }
+.about .ab-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; counter-reset: s; }
+.about .ab-steps li { position: relative; padding: 18px 20px 0 0; }
+.about .ab-steps li::before { content: ""; position: absolute; left: 0; right: 0; top: 0; border-top: 2px solid var(--ink); }
+.about .ab-steps li::after { content: ""; position: absolute; top: -4px; right: 0; width: 7px; height: 7px; border-top: 1.5px solid var(--ink); border-right: 1.5px solid var(--ink); transform: rotate(45deg); }
+.about .ab-steps li:last-child::after { display: none; }
+.about .ab-steps h3 { font-size: 15px; font-weight: 700; }
+.about .ab-steps h3 + p { margin-top: 10px; }
+.about .ab-steps p + p { margin-top: 16px; }
+.about .ab-steps p { margin-top: 6px; font-size: 12.5px; line-height: 1.55; color: var(--ink2); }
+.about .ab-steps p b { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .1em; color: var(--mute); margin-bottom: 1px; }
+.about .ab-note { margin-top: 28px; font-size: 13px; color: var(--ink2); }
+
+@media (max-width: 960px) {
+  .about .ab-grid { grid-template-columns: 1fr; margin-top: 36px; }
+  .about .ab-l { padding-right: 0; }
+  .about .ab-r { padding-left: 0; border-left: 0; margin-top: 40px; }
+  .about .ab-steps { grid-template-columns: 1fr; gap: 0; }
+  .about .ab-steps li { padding: 16px 0 18px 22px; border-left: 2px solid var(--ink); }
+  .about .ab-steps li::before, .about .ab-steps li::after { display: none; }
+}
+@media (max-width: 560px) {
+  .about { padding: 56px 0 56px; }
+  .about .ab-proof li { grid-template-columns: 30px 1fr; }
+  .about .ab-proof .fig { grid-column: 2; grid-row: auto; text-align: left; font-size: 20px; }
+  .about .ab-proof p { grid-column: 2; }
+}
+/* ───────── About 끝 ───────── */
