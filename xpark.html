@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=6ffe5ff2">
+<link rel="stylesheet" href="assets/site.css?v=d6ccffd1">
 </head>
 <body data-proj="xpark">
 <header class="top">
@@ -75,69 +75,97 @@
   </div>
 </section>
 
+
 <section class="sl" id="game-room">
   <div class="wrap">
     <div class="sl-h"><p class="eyebrow">Project 01 · X PARK · Game Room</p><p class="chips"><span class="on">PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
-    <h2 class="ttl">게임 룸을 가라오케 방에서 분리해 <br>공간 제약 없는 참여 구조를 만들었습니다.</h2>
-    <div class="g c-ba">
+    <h2 class="ttl">가라오케 방에 묶인 참여 인원 제약을 풀기 위해 <br>장소와 독립된 게임 룸 구조를 제안했습니다.</h2>
+    <div class="g c2 xp-gr">
       <div>
-        <p class="lab">Before <small>제약 · 파트너사 초기안</small></p>
+        <p class="lab ac"><span class="xp-no">01</span>Problem <small>기존 참여 제약</small></p>
         <div class="card d box-room">
           <p class="note">가라오케 방 A</p>
-          <div class="vstack">
-            <div class="card ctr"><h3>방 A</h3><p>참가자</p></div>
-            <span class="vline"></span>
-            <div class="card ctr wide"><h3>게임 룸</h3><p>방 A 안에서만 열림</p></div>
+          <div class="xp-room">
+            <div class="card ctr"><h3>방 A 참가자</h3></div>
+            <span class="harr" aria-hidden="true"></span>
+            <div class="card w ctr"><h3>방 A 전용 게임 룸</h3></div>
           </div>
         </div>
-        <p class="desc">같은 가라오케 방의 이용객끼리만 참여할 수 있어, <br><b>1~3명처럼 소수가 방문한 경우</b> 게임 참여자를 충분히 모으기 어려웠습니다.</p>
+        <p class="desc">같은 방 이용객끼리만 참여할 수 있어, <b>소수 방문객만으로는 인원을 확보하기 어려웠습니다.</b></p>
       </div>
-      <div class="ba-mid mid" aria-hidden="true"><span class="arr"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div>
-      <div>
-        <p class="lab ac">After <small>해결 · 출시 제품</small></p>
-        <div class="merge">
-          <div class="m3">
-            <div class="card ctr"><h3>방 B</h3><p class="hl">+ 참가자</p></div>
-            <div class="card ctr"><h3>방 A</h3><p>참가자</p></div>
-            <div class="card ctr"><h3>다른 장소</h3><p class="hl">+ 참가자</p></div>
-          </div>
-          <svg class="mlines" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0v14q0 6 6 6h60q6 0 6 6v14M150 0v40M250 0v14q0 6-6 6h-60q-6 0-6 6v14" fill="none" stroke="#9e9e9e" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg>
-          <div class="card o t ctr hub"><h3>독립형 게임 룸</h3><p class="ac">QR코드, URL 초대로 입장</p></div>
-        </div>
-        <ol class="nl" style="margin-top:28px">
-          <li><span class="n">01</span><div><h3>게임 룸의 공간 독립</h3><p>가라오케 방과 게임 룸을 분리했습니다.</p></div></li>
-          <li><span class="n">02</span><div><h3>초대 범위 확장</h3><p>QR코드나 URL로 다른 방과 다른 장소의 참가자도 입장할 수 있게 했습니다.</p></div></li>
-        </ol>
+      <div class="vr">
+        <p class="lab ac"><span class="xp-no">02</span>Key Decision <small>판단 기준</small></p>
+        <p class="xp-goal"><span class="note">설계 목표</span><b>소수 방문객도 다른 방·장소의 참가자와 함께 게임할 수 있도록 참여 범위 확장</b></p>
+        <ul class="xp-chk">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></span>서로 다른 장소의 참여 허용</li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></span>기존 QR 진입 흐름 유지</li>
+        </ul>
       </div>
     </div>
+    <p class="lab ac xp-sec"><span class="xp-no">03</span>Policy <small>게임 룸 구조와 입장 규칙</small></p>
+    <div class="g xp-pol">
+      <div class="merge">
+        <div class="m3">
+          <div class="card ctr"><h3>방 A</h3></div>
+          <div class="card ctr"><h3>방 B</h3></div>
+          <div class="card ctr"><h3>다른 장소</h3></div>
+        </div>
+        <svg class="mlines" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0v14q0 6 6 6h60q6 0 6 6v14M150 0v40M250 0v14q0 6-6 6h-60q-6 0-6 6v14" fill="none" stroke="#159e87" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg>
+        <div class="card o t ctr hub"><h3>독립형 게임 룸</h3><p class="ac">입장용 QR·URL로 같은 게임에 참여</p></div>
+      </div>
+      <div class="vr">
+        <p class="note b">구현 규칙</p>
+        <ul class="xp-impl">
+          <li>룸 생성</li>
+          <li>닉네임 식별</li>
+          <li>QR·URL 초대</li>
+          <li>선택 비밀번호</li>
+          <li>최대 30명</li>
+        </ul>
+      </div>
+    </div>
+    <p class="strip"><span class="lab">Key Decision</span>기존 QR 진입 경험은 유지하고, 참여 단위를 가라오케 방에서 독립된 게임 룸으로 전환했습니다.</p>
   </div>
 </section>
 
 <section class="sl" id="role-flow">
   <div class="wrap">
     <div class="sl-h"><p class="eyebrow">Project 01 · X PARK · Role Flow</p><p class="chips"><span class="on">PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
-    <h2 class="ttl">방을 만든 사람에게 고정됐던 출제자 역할을 <br>다른 참가자에게 맡길 수 있도록 바꿨습니다.</h2>
-    <div class="g c-ba" style="grid-template-columns:.8fr 48px 1.6fr">
-      <div>
-        <p class="lab">Before <small>제약 · 파트너사 초기안</small></p>
-        <div class="vstack" style="padding:28px 0 8px">
-          <span class="pillbox">방 생성</span>
-          <span class="vline"></span>
-          <div class="card ctr wide"><h3>호스트 = 출제자 고정</h3><p>자동 지정 · 변경 불가</p></div>
-        </div>
-        <p class="desc">방을 만든 사람이 <b>자동으로 출제자</b>가 되어, <br>본인이 원하는 역할을 선택할 수 없었습니다.</p>
+    <h2 class="ttl">호스트가 출제자 역할을 다른 참가자에게 넘길 수 있도록 <br>권한과 화면 전환 정책을 설계했습니다.</h2>
+    <div class="xp-rfh">
+      <p class="lab ac">Role Flow <small>출제자 변경 경로</small></p>
+      <p class="lab">Before <small>파트너사 초기안 · 방을 만든 사람이 출제자로 고정</small></p>
+    </div>
+    <div class="xp-rf">
+      <div class="xp-c1">
+        <span class="pillbox">방 생성</span>
+        <p class="note">호스트</p>
+        <span class="vline"></span>
+        <div class="card ctr"><h3>기본 출제자</h3><p>= 호스트</p></div>
       </div>
-      <div class="ba-mid mid" aria-hidden="true"><span class="arr"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div>
-      <div>
-        <p class="lab ac">After <small>해결 · 출시 제품</small></p>
-        <div class="hflow" style="padding:28px 0 8px">
-          <span class="pillbox">방 생성</span><span class="hl-sep">›</span>
-          <div class="card ctr"><h3>기본 출제자</h3><p>호스트 자동 지정</p></div><span class="hl-sep">›</span>
-          <div class="card o t ctr"><p class="ac" style="margin:0 0 2px">게임 시작 전 대기 화면</p><h3>출제자 지정·변경</h3><p>변경 확인 팝업 · 참가자 안내</p></div><span class="hl-sep">›</span>
-          <div class="ctr"><h3 style="font-size:15px">호스트도 <br>답변자로 참여</h3></div>
-        </div>
-        <p class="desc" style="text-align:center"><b>방 생성자와 출제자의 역할을 분리</b>해, 호스트도 참가자로 퀴즈를 즐길 수 있도록 변경했습니다.</p>
+      <span class="harr" aria-hidden="true"></span>
+      <div class="xp-col">
+        <div class="card w ln"><p class="note">게임 시작 전 · 대기 화면</p><h3>출제자 버튼으로 참가자 선택</h3></div>
+        <p class="xp-mid">게임 시작 후</p>
+        <div class="card w ln"><p class="note">게임 진행 중 · 메뉴</p><h3>출제자 교대에서 참가자 선택</h3></div>
       </div>
+      <span class="harr" aria-hidden="true"></span>
+      <div class="xp-pop">
+        <div class="card o t ctr"><h3>변경 확인 팝업</h3><p class="ac">예 · 아니요</p></div>
+        <p class="xp-mid">아니요 → 현재 역할 유지</p>
+      </div>
+      <span class="harr a xp-yes"><b>예</b></span>
+      <div class="xp-col">
+        <div class="card t ln"><p class="note">새 출제자</p><h3>출제자 화면으로 전환</h3></div>
+        <div class="card w ln"><p class="note">기존 출제자</p><h3>답변자 화면으로 전환</h3></div>
+        <div class="card w ln"><p class="note">전체 참가자</p><h3>출제자 교대 안내 팝업 표시</h3></div>
+      </div>
+    </div>
+    <div class="cols4 xp-perm">
+      <div><p class="lab">Policy</p><p class="note">역할별 권한</p></div>
+      <div><h3>호스트</h3><p>게임 룸 생성, 비밀번호 설정</p><p>입장용 QR·URL 공유</p></div>
+      <div class="on"><h3>출제자</h3><p>규칙 설정, 문제 진행, 정오답 판정</p><p>출제자 교대, 게임 종료</p></div>
+      <div><h3>답변자</h3><p>버튼을 눌러 응답</p><p>응답 순서, 내 점수 확인</p></div>
     </div>
   </div>
 </section>
@@ -145,33 +173,41 @@
 <section class="sl" id="policy">
   <div class="wrap">
     <div class="sl-h"><p class="eyebrow">Project 01 · X PARK · Policy</p><p class="chips"><span>PROBLEM</span><span class="on">ACTION</span><span>RESULT</span></p></div>
-    <h2 class="ttl">최대 인원과 예외 처리 정책을 정리해 <br>2인 팀이 바로 개발할 수 있는 화면명세서를 만들었습니다.</h2>
-    <div class="g c-73" style="grid-template-columns:1.75fr 1fr">
-      <div>
-        <div class="dec">
-          <p class="lab">Key Decision <small>방 생성·초대</small></p>
-          <p class="big">한 게임 룸에 동시에 참여할 수 있는 인원을 최대 30명으로 정했습니다.</p>
-          <dl>
-            <div><dt>검토</dt><dd>동시 참여 인원 규모와 서버 비용 및 부하, 확장성을 고려해 게임 룸별 참여 인원 상한 검토</dd></div>
-            <div><dt>결정</dt><dd class="ac">게임 룸당 최대 30명 참여</dd></div>
-            <div><dt>반영</dt><dd>방 생성·입장 정책과 화면명세서에 최대 참여 인원 및 정원 초과 시 처리 기준 반영</dd></div>
-          </dl>
-        </div>
-        <p class="lab" style="margin-top:36px">Policy Scope <small>정책 영역</small></p>
-        <div class="cols4">
-          <div><h3>역할·권한</h3><p>호스트가 기본 출제자를 맡되, 다른 참가자를 출제자로 지정·변경 (<a class="ref" href="#role-flow">Role Flow</a>)</p></div>
-          <div class="on"><h3>방 생성·초대</h3><p>QR코드, URL 초대와 입장</p></div>
-          <div><h3>재접속·게임 상태</h3><p>재입장, 진행 단계별 상태</p></div>
-          <div><h3>예외 처리</h3><p>정원 초과, 연결 끊김, 재입장 등 예외 상황별 처리 기준 정의</p></div>
+    <h2 class="ttl">참가자 상태에 따라 입장과 재접속을 구분하고, <br>게임 진행 중 예외와 화면 동기화 정책을 정의했습니다.</h2>
+    <p class="lab ac">Policy 01 <small>입장·재접속 정책</small></p>
+    <div class="dtree xp-dt">
+      <span class="pillbox">게임 진행 중 입장 요청</span>
+      <span class="vline"></span>
+      <div class="card d ctr xp-q"><h3>기존 참가자인가?</h3></div>
+      <div class="yn" aria-hidden="true"><span class="y"><b>아니오</b></span><span class="n"><b>예</b></span></div>
+      <div class="two">
+        <div class="card ctr xp-leaf"><h3>✕ 신규 입장 제한</h3></div>
+        <div class="dtree xp-sub">
+          <div class="card d ctr xp-q"><h3>닉네임 선택 후, 이미 접속 중인가?</h3></div>
+          <div class="yn" aria-hidden="true"><span class="y"><b>예</b></span><span class="n"><b>아니오</b></span></div>
+          <div class="two">
+            <div class="card ctr"><h3>✕ 재접속 오류 · 중복 연결 차단</h3></div>
+            <div class="card t ln ctr"><h3>✓ 역할별 화면으로 복귀</h3></div>
+          </div>
         </div>
       </div>
-      <div class="vr">
-        <p class="lab">Screen Spec <small>화면명세서 v2.1 · 화면 ID 3</small></p>
-        <div class="spec">
-          <figure class="shot"><img src="assets/img/screen-spec.webp" alt="호스트 룸 접속 화면의 화면명세서" loading="lazy"></figure>
-          <div class="callout"><h3 class="ac">최대 30명 참여 정책 반영</h3><p>룸 접속 화면에 참여 가능 인원을 안내하고 QR코드, URL로 참가자를 초대하도록 설계</p><p class="note">호스트 룸 접속 화면</p></div>
-        </div>
+    </div>
+    <p class="lab ac xp-sec">Policy 02 <small>게임 상태 동기화</small></p>
+    <div class="xp-sync">
+      <div class="card"><p class="note">답변자</p><h3>응답 버튼 누름</h3></div>
+      <span class="harr" aria-hidden="true"></span>
+      <div class="card t ln"><p class="note ac">게임 상태</p><h3>첫 입력만 응답 순서에 기록</h3></div>
+      <span class="harr a" aria-hidden="true"></span>
+      <div class="xp-col">
+        <div class="card w ln"><h3>출제자 화면</h3><p>응답 순서, 지연 시간 표시</p></div>
+        <div class="card w ln"><h3>답변자 화면</h3><p>응답 순서 표시, 내 버튼 비활성</p></div>
       </div>
+    </div>
+    <div class="other xp-more">
+      <div><p class="lab" style="margin:0">Policy</p><p class="note">추가 상태 변경 규칙</p></div>
+      <div><h3>오답 판정</h3><p>응답 순서 조정, 답변 버튼 재활성화</p><p class="xp-to">→ 참가자 화면 갱신</p></div>
+      <div><h3>다음 문제</h3><p>새 문제 전환, 응답 상태 초기화</p><p class="xp-to">→ 참가자 화면 갱신</p></div>
+      <div><h3>게임 종료</h3><p>정답 수 기준 순위 집계, 동점 처리</p><p class="xp-to">→ 최종 순위 화면</p></div>
     </div>
   </div>
 </section>
@@ -188,9 +224,11 @@
             <span style="left:17%">2023.01</span><span style="left:32%">2023.04</span><span style="left:47%">2023.07</span><span style="left:62%">2023.10</span><span style="left:77%">2024.01</span><span style="left:92%">2024.04</span></div>
           <div class="tl-bars"><span class="b0">기획 · 개발 · 원격 참여 테스트</span><span class="b1">출시 후 약 10개월 운영</span></div>
         </div>
-        <p class="lab ac" style="margin-top:36px">Verification <small>동작 검증</small></p>
-        <p class="body">출시 전, 일본 JOYSOUND 담당자와 한국 개발팀이 서로 다른 장소에서 <b>하나의 게임 룸에 참여</b>해 원격 참여 정상 동작을 확인했습니다.</p>
-        <p class="body">또한 <b>스마트폰 실기기 30대를 하나의 게임 룸에 동시 접속</b>시켜, 최대 참여 인원에서도 게임이 정상적으로 진행되는지 검증했습니다.</p>
+        <p class="lab ac" style="margin-top:36px">Verification <small>출시 전 동작 검증</small></p>
+        <div class="g c2 xp-ver">
+          <div><p class="cnt">30대</p><h3>최대 참여 인원 검증</h3><p>스마트폰 실기기 30대를 하나의 게임 룸에 동시 접속시켜 정상 게임 진행 확인</p></div>
+          <div><p class="cnt">원격 참여</p><h3>장소 독립성 검증</h3><p>서로 다른 장소의 한국 개발팀·일본 JOYSOUND 담당자가 하나의 게임 룸에 참여해 정상 동작 확인</p></div>
+        </div>
         <p class="strip"><span class="lab">Result</span>출시 후 후속 주력 기종까지 탑재되어 현재도 서비스되고 있습니다.</p>
       </div>
       <div class="vr">
@@ -205,16 +243,16 @@
 <section class="sl" id="operation">
   <div class="wrap">
     <div class="sl-h"><p class="eyebrow">Project 01 · X PARK · Operation</p><p class="chips"><span class="on">PROBLEM</span><span class="on">ACTION</span><span class="on">RESULT</span></p></div>
-    <h2 class="ttl">출시 직후 발생한 재접속 장애의 원인 4가지를 로그로 찾아내고 <br>접속 복구 흐름을 개선했습니다.</h2>
-    <p class="lab ac">Problem <small>출시 직후 일본 현지에서 발생한 재접속 장애</small></p>
+    <h2 class="ttl">출시 직후 발생한 재접속 장애를 4개 영역으로 나눠 점검하고, <br>접속 복구 흐름을 개선했습니다.</h2>
+    <p class="lab ac">Problem <small>개선 전 · 출시 직후 일본 현지에서 발생한 재접속 장애</small></p>
     <div class="flow withsep" style="--n:3">
       <div class="card"><span class="step-n">01</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2-1.4M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8A15 15 0 0 0 10.7 5"/><path d="M12 20h.01"/></svg></span><h3>네트워크 단절</h3><p>불안정한 네트워크 환경에서 일본 현지 단말의 연결이 끊김</p></div><span class="sep">›</span>
       <div class="card"><span class="step-n">02</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.9a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/><path d="M12 20h.01"/></svg></span><h3>연결 복구</h3><p>단말의 네트워크는 다시 연결됨</p></div><span class="sep">›</span>
-      <div class="card"><span class="step-n">03</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5h.01"/></svg></span><h3>기존 게임 룸 재입장 실패</h3><p>기존 QR로 다시 들어가면 오류가 반복됨</p></div>
+      <div class="card w xp-bad"><span class="step-n">03</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5h.01"/></svg></span><h3>기존 게임 룸 재입장 실패</h3><p>기존 QR로 다시 들어가면 오류가 반복됨 → <b>게임 복귀 불가</b></p></div>
     </div>
     <div class="g c2" style="margin-top:40px;grid-template-columns:1fr 1fr">
       <div>
-        <p class="lab ac">Analysis <small>운영 로그로 확인한 원인 4가지</small></p>
+        <p class="lab ac">Research <small>운영 로그로 나눠 점검한 4개 영역</small></p>
         <ol class="nl plain g2">
           <li><span class="n">01</span><div><h3>세션 상태 불일치</h3><p>서버의 기존 참여 정보와 재입장 요청이 어긋남</p></div></li>
           <li><span class="n">02</span><div><h3>실시간 연결 복구 실패</h3><p>네트워크 복구 후 게임 이벤트를 받지 못함</p></div></li>
@@ -222,14 +260,19 @@
           <li><span class="n">04</span><div><h3>재접속 예외 처리 부족</h3><p>기존 QR 재입장이 기존 참여 상태와 충돌</p></div></li>
         </ol>
       </div>
-      <div>
+      <div class="vr">
         <p class="lab ac">Action <small>백엔드 개발자와 약 1개월 공동 대응</small></p>
         <ol class="nl plain">
           <li><span class="n">01</span><div><h3>원인 영역별 공동 점검</h3><p>백엔드 개발자와 원인 영역별로 재입장 시나리오를 나눠 함께 점검</p></div></li>
           <li><span class="n">02</span><div><h3>접속 복구 흐름·정책 정비</h3><p>기존 참여자 식별, 연결 복구, 게임 상태 동기화 및 중복 재입장 예외를 중심으로 접속 복구 흐름과 화면 동작을 보완</p></div></li>
-          <li><span class="n">03</span><div><h3>수정 후 동작 검증</h3><p>네트워크 단절 → 연결 복구 → 기존 게임 룸 재입장 상황에서 오류 재발 여부와 게임 진행 가능 여부 확인</p></div></li>
         </ol>
       </div>
+    </div>
+    <p class="lab ac xp-sec">Verification <small>개선 후 · 복구 동작 검증</small></p>
+    <div class="flow withsep" style="--n:3">
+      <div class="card"><span class="step-n">01</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2-1.4M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8A15 15 0 0 0 10.7 5"/><path d="M12 20h.01"/></svg></span><h3>네트워크 단절</h3></div><span class="sep">›</span>
+      <div class="card"><span class="step-n">02</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.9a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/><path d="M12 20h.01"/></svg></span><h3>연결 복구</h3></div><span class="sep">›</span>
+      <div class="card t ln"><span class="step-n">03</span><span class="ac"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></span></span><h3>기존 게임 룸 재입장 성공</h3><p>역할별 화면 복귀 → 게임 정상 진행</p></div>
     </div>
     <p class="strip"><span class="lab">Result</span>약 1개월 대응 후 접속 복구 흐름을 개선해 정상적으로 게임에 복귀할 수 있게 했습니다.<span class="rt">이후 2024년 5월까지 서비스 운영 담당</span></p>
   </div>
@@ -240,14 +283,16 @@
     <div class="sl-h"><p class="eyebrow">Project 01 · X PARK · Scope</p></div>
     <h2 class="ttl" style="margin-bottom:0">2인 팀에서 기획과 정책 설계부터 출시, 운영까지 <br>PM으로서 제품 전 과정을 이끌었습니다.</h2>
     <ol class="scope">
-      <li><span class="n">01</span><h3>기획·정책 설계</h3><p>독립형 게임 룸 구조와 출제자 지정 흐름을 제안하고 참여 인원·예외 처리 정책을 결정</p>
-        <div class="out"><p class="lab">Output · 산출물</p><p>서비스 구조 제안, 정책 정의 (<a class="ref" href="#game-room">Game Room</a>–<a class="ref" href="#policy">Policy</a>)</p></div></li>
+      <li><span class="n">01</span><h3>기획·가설 검증 설계</h3>
+        <div><p>참여형 콘텐츠의 수요를 확인하기 위한 PoC 가설과 측정 지표를 검토하고, 독립형 게임 룸 구조 및 참여·예외 처리 정책을 설계</p>
+          <dl class="xp-poc"><div><dt>가설</dt><dd>콘텐츠 관람자에게 직접 플레이 기회를 제공하면 참여 수요가 확인될까?</dd></div><div><dt>검증 계획</dt><dd>배너 터치 수·기존 유사 기능 사용량 비교, SNS 반응, 체험자 설문</dd></div></dl></div>
+        <div class="out"><p class="lab">Output · 산출물</p><p>PoC 검증 계획 · 서비스 구조 제안 <br>참여·예외 처리 정책 정의 (<a class="ref" href="#game-room">Game Room</a>–<a class="ref" href="#policy">Policy</a>)</p></div></li>
       <li><span class="n">02</span><h3>요구사항·상세 설계 및 개발 협업</h3><p>서비스 정책을 요구사항, 기능, 화면 단위의 명세로 구체화하고 백엔드 개발자와 프론트엔드를 공동 개발</p>
         <div class="out"><p class="lab">Output · 산출물</p><p>요구사항 정의서, 기능명세서, <br>화면명세서, 평가항목서</p></div></li>
       <li><span class="n">03</span><h3>출시 관리</h3><p>기능 우선순위와 일정을 관리하고 일본 파트너사와 협의하며 원격 참여 테스트 진행</p>
         <div class="out"><p class="lab">Result · 성과</p><p>2023.07.25 JOYSOUND 대상 기종 정식 출시</p></div></li>
       <li><span class="n">04</span><h3>운영·장애 대응</h3><p>이용 지표와 장애 로그를 점검하고 재접속 장애 대응과 업데이트, CS를 맡음</p>
-        <div class="out"><p class="lab">Result · 성과</p><p>재접속 오류 개선 <br>2024.05까지 서비스 운영 (<a class="ref" href="#operation">Operation</a>)</p></div></li>
+        <div class="out"><p class="lab">Result · 성과</p><p>재접속 오류 개선 <br>2024.05까지 출시 후 운영 담당 (<a class="ref" href="#operation">Operation</a>)</p></div></li>
     </ol>
     <p class="strip g"><span class="lab">Also Explored <small>미출시 확장 기획</small></span>2023년 말 실시간 방송형 퀴즈를 기획하고 개발에 착수했으나, 회사 일본 이전으로 중단되었습니다.</p>
   </div>
