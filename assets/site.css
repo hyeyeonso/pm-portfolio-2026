@@ -1096,10 +1096,6 @@ body[data-proj="payse"] .yn > span::before { bottom: 2px; }
 body[data-proj="payse"] .two .card { padding: 18px 12px; }
 body[data-proj="payse"] .two .card h3 { font-size: 17px; }
 body[data-proj="payse"] .two .card p { font-size: 13px; }
-.pz-nn .yn .n::after { display: none; }
-.pz-nn .yn .n::before { bottom: 0; }
-.pz-nn .two { align-items: start; }
-.pz-nn .two > .card:last-child { margin-top: -14px; }
 body[data-proj="payse"] .other { grid-template-columns: auto 1.1fr 1fr; }
 body[data-proj="payse"] .other > .lab small { display: block; margin: 4px 0 0; letter-spacing: 0; }
 body[data-proj="payse"] .other h3 { font-size: 16px; }
@@ -1133,7 +1129,6 @@ body[data-proj="payse"] .scope > li { padding: 18px 0; align-items: center; }
   .pz-cg { grid-template-columns: 1fr; gap: 14px; } .pz-cases > .vr { padding-left: 0; }
   .pz-in { padding-right: 0; } .pz-pair::before, .pz-pair::after { display: none; }
   .pz-ba { padding-left: 0; } .pz-row::before, .pz-row::after { display: none; }
-  .pz-nn .two > .card:last-child { margin-top: 0; }
   body[data-proj="payse"] .dtree .pillbox { white-space: normal; min-width: 0; }
   .pz-r3 { grid-template-columns: 1fr; } .pz-r3 > .pz-ha { display: none; } .pz-r3 > .lab { border-right: 0; }
   body[data-proj="payse"] .scope > li { grid-template-columns: 44px 1fr; }
