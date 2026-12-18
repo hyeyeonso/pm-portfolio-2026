@@ -91,7 +91,7 @@
 <section class="sl" id="mic-input">
   <div class="wrap">
     <div class="sl-h"><p class="eyebrow">Project 02 · ADX / AIVO · Mic Input</p><p class="chips"><span class="on">PROBLEM</span><span class="on">ACTION</span><span class="on">RESULT</span></p></div>
-    <h2 class="ttl">버튼 직후 말하는 사용자 행동에서 검색 실패 원인을 찾고, <br>입력 방식을 바꿔 음성 곡 검색 성공률을 40%대에서 90% 이상으로 높였습니다.</h2>
+    <h2 class="ttl">버튼 직후 말하는 사용자 행동에서 검색 실패 원인을 찾고, <br>입력 방식을 바꿔 음성 인식 정확도를 40%대에서 90% 이상으로 높였습니다.</h2>
     <div class="g c-ba">
       <div>
         <p class="lab ac">Problem <small>사용자 행동 관찰 - 인식 시작 약 1초 지연</small></p>
@@ -120,14 +120,14 @@
       <div>
         <p class="lab ac">Verification <small>동일 조건 전·후 비교</small></p>
         <dl class="kv">
-          <div><dt>측정 지표</dt><dd><b>음성 곡 검색 성공률</b></dd></div>
+          <div><dt>측정 지표</dt><dd><b>음성 인식 정확도</b></dd></div>
           <div><dt>비교 방법</dt><dd>같은 조건에서 입력 방식만 바꿔 개선 전·후 테스트</dd></div>
         </dl>
       </div>
       <div class="adx-res">
-        <p class="lab ac">Result <small>음성 곡 검색 성공률</small></p>
+        <p class="lab ac">Result <small>음성 인식 정확도</small></p>
         <div class="bign adx-bl"><span class="l">개선 전</span><span></span><span class="l">개선 후</span><span class="mute">40%대</span><span class="ac a-arr">→</span><span class="ac">90% 이상</span></div>
-        <p class="note">*TTA 시험의 STT 인식률(<a class="ref" href="#quality">Quality</a>)과는 측정 방식이 다른 별도 지표입니다.</p>
+        <p class="note">*TTA 시험의 인식률(<a class="ref" href="#quality">Quality</a>)과는 측정 방식이 다른 별도 측정 결과입니다.</p>
       </div>
     </div>
   </div>
@@ -176,8 +176,8 @@
         <p class="lab ac">Research <small>로케이션 테스트 로그 분석</small></p>
         <p class="note">JOYSOUND 점포 4곳 · 2022.01.28 – 03.31 · 음성검색 로그 분류</p>
         <div class="adx-stat"><p class="cnt ac">30.8%</p><div><h3 class="ac">검색 데이터 미지원</h3><p>전체 음성검색 로그의 30.8%, 실패 원인 4가지 중 가장 높은 비중</p></div></div>
-        <div class="adx-fb" role="img" aria-label="음성검색 로그 분류 비중 막대: 검색 데이터 미지원 30.8%로 실패 원인 중 가장 큼, 그 밖에 조작 실수, 기타 불일치, 음성 끊김, 인식 일치"><i class="a" style="flex:30.8"></i><i style="flex:16.53;background:#e0e0e0"></i><i style="flex:7.6;background:#ebebeb"></i><i style="flex:6.58;background:#f3f3f3"></i><i style="flex:38.49;background:#bdbdbd"></i></div>
-        <ul class="adx-lg" aria-hidden="true"><li class="on"><i class="a"></i>검색 데이터 미지원</li><li><i style="background:#e0e0e0"></i>조작 실수</li><li><i style="background:#ebebeb"></i>기타 불일치</li><li><i style="background:#f3f3f3"></i>음성 끊김</li><li><i style="background:#bdbdbd"></i>인식 일치</li></ul>
+        <div class="adx-fb" role="img" aria-label="음성검색 로그 분류 비중 막대: 검색 데이터 미지원 30.8%로 실패 원인 중 가장 큼, 그 밖에 조작 실수, 기타 불일치, 음성 끊김, 검색 성공"><i class="a" style="flex:30.8"></i><i style="flex:16.53;background:#e0e0e0"></i><i style="flex:7.6;background:#ebebeb"></i><i style="flex:6.58;background:#f3f3f3"></i><i style="flex:38.49;background:#bdbdbd"></i></div>
+        <ul class="adx-lg" aria-hidden="true"><li class="on"><i class="a"></i>검색 데이터 미지원</li><li><i style="background:#e0e0e0"></i>조작 실수</li><li><i style="background:#ebebeb"></i>기타 불일치</li><li><i style="background:#f3f3f3"></i>음성 끊김</li><li><i style="background:#bdbdbd"></i>검색 성공</li></ul>
         <div class="dec adx-dec">
           <p class="lab">Key Decision <small>개선 우선순위</small></p>
           <p class="big ac">미지원 곡을 최우선 보강 대상으로 선정</p>
@@ -307,7 +307,7 @@
           </tbody>
         </table></div>
         <p class="adx-sta"><b>STA 외부 시험</b>TTA와 별도로 진행한 시험, 평가 기준 충족</p>
-        <p class="note" style="margin-top:10px">*인식률은 시험용 발화의 인식 결과로, <a class="ref" href="#mic-input">Mic Input</a>의 음성 곡 검색 성공률과 다른 지표입니다.</p>
+        <p class="note" style="margin-top:10px">*인식률은 TTA 시험용 발화 기준 결과로, <a class="ref" href="#mic-input">Mic Input</a>의 음성 인식 정확도(개선 전후 테스트)와 측정 방식이 다릅니다.</p>
       </div>
     </div>
   </div>
@@ -320,7 +320,7 @@
     <ol class="scope adx-scope">
       <li><span class="n">01</span><h3>사용자 경험 개선</h3>
         <dl class="adx-pm"><div><dt>문제</dt><dd>버튼 직후 발화의 앞부분이 누락돼 음성 곡 검색 실패</dd></div><div><dt>방법</dt><dd>마이크 상시 대기로 입력 준비 방식 변경</dd></div></dl>
-        <div class="out"><p class="lab">Verification · 검증</p><p>동일 조건 전후 테스트 <br>음성 곡 검색 성공률 <b>40%대 → 90% 이상</b> (<a class="ref" href="#mic-input">Mic Input</a>)</p></div></li>
+        <div class="out"><p class="lab">Verification · 검증</p><p>동일 조건 전후 테스트 <br>음성 인식 정확도 <b>40%대 → 90% 이상</b> (<a class="ref" href="#mic-input">Mic Input</a>)</p></div></li>
       <li><span class="n">02</span><h3>데이터 운영</h3>
         <dl class="adx-pm"><div><dt>문제</dt><dd>인기곡 중심 DB와 현장 로그의 ‘검색 데이터 미지원’</dd></div><div><dt>방법</dt><dd>검색 수요 기준 보강 우선순위 결정, 주 단위 보강·검증</dd></div></dl>
         <div class="out"><p class="lab">Verification · 검증</p><p>실제 일본어 발화 검증 후 반영 <br>검색 대상 <b>약 10,000곡 → 약 55,000곡</b> (<a class="ref" href="#search-scope">Search Scope</a>–<a class="ref" href="#data-operation">Data Operation</a>)</p></div></li>
